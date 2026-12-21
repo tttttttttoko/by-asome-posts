@@ -2,10 +2,46 @@
   "repo": "tttttttttoko/by-asome-posts",
   "base_url": "https://tttttttttoko.github.io/by-asome-posts/",
   "raw_base": "https://raw.githubusercontent.com/tttttttttoko/by-asome-posts/main/",
-  "updated_at": "2026-12-22T07:56:46+09:00",
-  "count": 1,
-  "latest": "2026-12-22-06",
+  "updated_at": "2026-12-22T08:39:34+09:00",
+  "count": 2,
+  "latest": "2026-12-22-celeb",
   "posts": [
+    {
+      "id": "2026-12-22-celeb",
+      "date": "2026-12-22",
+      "slot": "celeb",
+      "title": "고현정이 수시로 뿌린 그 미스트, 뭘까",
+      "titles": [
+        {
+          "type": "후킹형",
+          "text": "고현정이 수시로 뿌린 그 미스트, 뭘까"
+        },
+        {
+          "type": "검색형",
+          "text": "고현정 미스트 런드리유 카밍 고체미스트 가격·후기 비교"
+        },
+        {
+          "type": "질문형",
+          "text": "고현정 미스트, 50% 할인 16,000원이면 살 만할까?"
+        }
+      ],
+      "product": "런드리유 카밍 고체미스트 100g (고현정 미스트 · 클린 페이스 솔리드 미스트 카밍)",
+      "search_keyword": "런드리유 카밍 고체미스트",
+      "status": "ready",
+      "path": "posts/2026-12-22-celeb/",
+      "page": "posts/2026-12-22-celeb/index.html",
+      "post_txt": "posts/2026-12-22-celeb/post.txt",
+      "meta": "posts/2026-12-22-celeb/meta.json",
+      "images": [
+        "posts/2026-12-22-celeb/01.jpg",
+        "posts/2026-12-22-celeb/02.jpg",
+        "posts/2026-12-22-celeb/03.jpg",
+        "posts/2026-12-22-celeb/04.jpg",
+        "posts/2026-12-22-celeb/05.jpg",
+        "posts/2026-12-22-celeb/06.jpg"
+      ],
+      "hashtag_count": 30
+    },
     {
       "id": "2026-12-22-06",
       "date": "2026-12-22",
