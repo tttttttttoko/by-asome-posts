@@ -1,0 +1,46 @@
+{
+  "repo": "tttttttttoko/by-asome-posts",
+  "base_url": "https://tttttttttoko.github.io/by-asome-posts/",
+  "raw_base": "https://raw.githubusercontent.com/tttttttttoko/by-asome-posts/main/",
+  "updated_at": "2026-12-22T07:56:46+09:00",
+  "count": 1,
+  "latest": "2026-12-22-06",
+  "posts": [
+    {
+      "id": "2026-12-22-06",
+      "date": "2026-12-22",
+      "slot": "06",
+      "title": "겨울 김장김치 자리, 폭 37cm면 끝?",
+      "titles": [
+        {
+          "type": "후킹형",
+          "text": "겨울 김장김치 자리, 폭 37cm면 끝?"
+        },
+        {
+          "type": "검색형",
+          "text": "쿠쿠 고메큐브 41L 미니 김치냉장고 가격·단점 비교"
+        },
+        {
+          "type": "질문형",
+          "text": "좁은 주방 김장김치 보관, 고메큐브 41L로 될까?"
+        }
+      ],
+      "product": "쿠쿠 미식 컬렉션 고메큐브 미니 김치냉장고 41L 노블화이트 CKR-CNLL520NW",
+      "search_keyword": "쿠쿠 고메큐브",
+      "status": "ready",
+      "path": "posts/2026-12-22-06/",
+      "page": "posts/2026-12-22-06/index.html",
+      "post_txt": "posts/2026-12-22-06/post.txt",
+      "meta": "posts/2026-12-22-06/meta.json",
+      "images": [
+        "posts/2026-12-22-06/01.jpg",
+        "posts/2026-12-22-06/02.jpg",
+        "posts/2026-12-22-06/03.jpg",
+        "posts/2026-12-22-06/04.jpg",
+        "posts/2026-12-22-06/05.jpg",
+        "posts/2026-12-22-06/06.jpg"
+      ],
+      "hashtag_count": 30
+    }
+  ]
+}

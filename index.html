@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>by_asome 공용 창고 — 살림·육아 꿀템 연구소 · 매일 06시/12시 원고·이미지·제목 3안</title>
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #f5f6f4; color: #1d1d1f;
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Segoe UI", sans-serif;
+  line-height: 1.65; -webkit-text-size-adjust: 100%; }
+a { color: #05843f; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 18px 16px 48px; }
+header.top { padding: 6px 0 14px; }
+header.top h1 { font-size: 22px; margin: 0 0 4px; letter-spacing: -0.02em; }
+header.top p { margin: 0; color: #555; font-size: 14px; }
+.badge { display: inline-block; background: #e6f7ec; color: #067a3a; border-radius: 999px;
+  padding: 2px 10px; font-size: 12.5px; font-weight: 700; }
+.card { background: #fff; border: 1px solid #e3e6e1; border-radius: 14px; padding: 16px; margin: 14px 0; }
+.card h2 { font-size: 17px; margin: 0 0 10px; letter-spacing: -0.01em; }
+.card h3 { font-size: 15px; margin: 14px 0 6px; }
+.muted { color: #666; font-size: 13.5px; }
+.small { font-size: 12.5px; color: #777; }
+.kv { margin: 8px 0 0; padding: 0; list-style: none; font-size: 14px; }
+.kv li { padding: 2px 0; }
+.kv b { display: inline-block; min-width: 82px; color: #444; font-weight: 700; }
+.titles { list-style: none; margin: 0; padding: 0; }
+.titles li { display: flex; gap: 8px; align-items: center; flex-wrap: wrap;
+  border: 1px solid #e6e8e4; border-radius: 10px; padding: 10px 12px; margin: 8px 0; background: #fbfcfa; }
+.titles .tag { flex: none; background: #eef3ff; color: #2c4fb3; font-size: 12px; font-weight: 700;
+  border-radius: 6px; padding: 1px 7px; }
+.titles .t { flex: 1 1 220px; font-weight: 700; font-size: 14.5px; word-break: keep-all; }
+button.copy { flex: none; border: 1px solid #cfd4cc; background: #fff; color: #222; border-radius: 8px;
+  padding: 6px 10px; font-size: 12.5px; font-weight: 700; cursor: pointer; font-family: inherit; }
+button.copy:active { background: #eaf7ee; }
+button.copy.big { width: 100%; padding: 11px 12px; font-size: 14px; margin: 6px 0 8px; }
+pre.post { white-space: pre-wrap; word-break: break-word; margin: 0; padding: 14px;
+  background: #fbfbf9; border: 1px solid #e6e8e4; border-radius: 10px;
+  font-family: inherit; font-size: 14.5px; line-height: 1.75; }
+pre.post.plain { background: #fff; border-style: dashed; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 10px; }
+.tags span { background: #f0f4ff; color: #24408f; border-radius: 999px; padding: 3px 9px; font-size: 12.5px; }
+.gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 480px) { .gallery { grid-template-columns: 1fr; } }
+figure { margin: 0; background: #fff; border: 1px solid #e6e8e4; border-radius: 10px; overflow: hidden; }
+figure img { display: block; width: 100%; height: auto; }
+figcaption { padding: 8px 10px; font-size: 12.5px; color: #555; display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between; }
+.links { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 0; padding: 0; list-style: none; }
+.links a { display: inline-block; border: 1px solid #cfd4cc; border-radius: 8px; padding: 6px 10px;
+  font-size: 13px; text-decoration: none; background: #fff; }
+.links a:active { background: #eaf7ee; }
+.list { list-style: none; margin: 0; padding: 0; }
+.list li { border-top: 1px solid #eef0ec; padding: 10px 0; }
+.list li:first-child { border-top: 0; }
+.list a.title { font-weight: 700; font-size: 15px; text-decoration: none; }
+.hero { border: 2px solid #9fdcb5; }
+.crumb { margin: 0 0 8px; font-size: 13.5px; }
+footer { margin-top: 24px; color: #888; font-size: 12.5px; text-align: center; }
+details summary { cursor: pointer; font-weight: 700; font-size: 14px; padding: 4px 0; }
+code { background: #f1f3ef; border-radius: 4px; padding: 1px 5px; font-size: 12.5px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <span class="badge">공개 창고 · 1편</span>
+  <h1>by_asome 공용 창고</h1>
+  <p>살림·육아 꿀템 연구소 · 매일 06시/12시 원고·이미지·제목 3안</p>
+</header>
+
+<section class="card">
+  <h2>이 창고 쓰는 법</h2>
+  <p class="muted" style="margin:0 0 6px;">토코가 매 회차 <code>posts/YYYY-MM-DD-HH/</code> 폴더에 원고(<code>post.txt</code>), 제목 후보 3안(<code>meta.json</code>·<code>titles.txt</code>), 이미지 6장(<code>01.jpg</code>~<code>06.jpg</code>), 글 페이지(<code>index.html</code>)를 올려요. <b>최신 글이 맨 위</b>에 있어요.</p>
+  <ul class="links">
+    <li><a href="https://tttttttttoko.github.io/by-asome-posts/posts.json">posts.json</a></li>
+    <li><a href="https://raw.githubusercontent.com/tttttttttoko/by-asome-posts/main/posts.json">posts.json raw</a></li>
+    <li><a href="README.md">README</a></li>
+  </ul>
+</section>
+
+<section class="card hero" id="latest">
+  <p class="muted" style="margin:0 0 4px;"><b>가장 최신 글</b> · 2026-12-22 · 06회차 · ready</p>
+  <h2 style="font-size:19px;margin:0 0 8px;">겨울 김장김치 자리, 폭 37cm면 끝?</h2>
+  <ul class="kv">
+    <li><b>글 ID</b> 2026-12-22-06</li>
+    <li><b>제품명</b> 쿠쿠 미식 컬렉션 고메큐브 미니 김치냉장고 41L 노블화이트 CKR-CNLL520NW</li>
+    <li><b>쇼핑 커넥트 검색어</b> <strong>쿠쿠 고메큐브</strong></li>
+    <li><b>글 페이지</b> <a href="https://tttttttttoko.github.io/by-asome-posts/posts/2026-12-22-06/">https://tttttttttoko.github.io/by-asome-posts/posts/2026-12-22-06/</a></li>
+    <li><b>원고 파일</b> <a href="https://tttttttttoko.github.io/by-asome-posts/posts/2026-12-22-06/post.txt">https://tttttttttoko.github.io/by-asome-posts/posts/2026-12-22-06/post.txt</a></li>
+    <li><b>메타 파일</b> <a href="https://tttttttttoko.github.io/by-asome-posts/posts/2026-12-22-06/meta.json">https://tttttttttoko.github.io/by-asome-posts/posts/2026-12-22-06/meta.json</a></li>
+    <li><b>이미지 폴더</b> <a href="https://tttttttttoko.github.io/by-asome-posts/posts/2026-12-22-06/">https://tttttttttoko.github.io/by-asome-posts/posts/2026-12-22-06/</a> (01.jpg ~ 06.jpg)</li>
+  </ul>
+
+  <h3>제목 후보 3안</h3>
+  <ol class="titles">
+      <li><span class="tag">후킹형</span><span class="t">겨울 김장김치 자리, 폭 37cm면 끝?</span></li>
+      <li><span class="tag">검색형</span><span class="t">쿠쿠 고메큐브 41L 미니 김치냉장고 가격·단점 비교</span></li>
+      <li><span class="tag">질문형</span><span class="t">좁은 주방 김장김치 보관, 고메큐브 41L로 될까?</span></li>
+  </ol>
+
+  <h3>이미지 6장</h3>
+  <ul class="gallery" style="list-style:none;margin:0;padding:0;">
+      <li><a href="https://tttttttttoko.github.io/by-asome-posts/posts/2026-12-22-06/01.jpg" target="_blank" rel="noopener"><img src="https://tttttttttoko.github.io/by-asome-posts/posts/2026-12-22-06/01.jpg" alt="01.jpg" loading="lazy" style="width:100%;max-width:220px;height:auto;border-radius:8px;border:1px solid #e6e8e4;display:block;"></a><div class="small" style="margin-top:4px;"><b>01.jpg</b> · <a href="https://tttttttttoko.github.io/by-asome-posts/posts/2026-12-22-06/01.jpg" download="01.jpg">다운로드</a> · <a href="https://raw.githubusercontent.com/tttttttttoko/by-asome-posts/main/posts/2026-12-22-06/01.jpg" target="_blank" rel="noopener">raw</a></div></li>
+      <li><a href="https://tttttttttoko.github.io/by-asome-posts/posts/2026-12-22-06/02.jpg" target="_blank" rel="noopener"><img src="https://tttttttttoko.github.io/by-asome-posts/posts/2026-12-22-06/02.jpg" alt="02.jpg" loading="lazy" style="width:100%;max-width:220px;height:auto;border-radius:8px;border:1px solid #e6e8e4;display:block;"></a><div class="small" style="margin-top:4px;"><b>02.jpg</b> · <a href="https://tttttttttoko.github.io/by-asome-posts/posts/2026-12-22-06/02.jpg" download="02.jpg">다운로드</a> · <a href="https://raw.githubusercontent.com/tttttttttoko/by-asome-posts/main/posts/2026-12-22-06/02.jpg" target="_blank" rel="noopener">raw</a></div></li>
+      <li><a href="https://tttttttttoko.github.io/by-asome-posts/posts/2026-12-22-06/03.jpg" target="_blank" rel="noopener"><img src="https://tttttttttoko.github.io/by-asome-posts/posts/2026-12-22-06/03.jpg" alt="03.jpg" loading="lazy" style="width:100%;max-width:220px;height:auto;border-radius:8px;border:1px solid #e6e8e4;display:block;"></a><div class="small" style="margin-top:4px;"><b>03.jpg</b> · <a href="https://tttttttttoko.github.io/by-asome-posts/posts/2026-12-22-06/03.jpg" download="03.jpg">다운로드</a> · <a href="https://raw.githubusercontent.com/tttttttttoko/by-asome-posts/main/posts/2026-12-22-06/03.jpg" target="_blank" rel="noopener">raw</a></div></li>
+      <li><a href="https://tttttttttoko.github.io/by-asome-posts/posts/2026-12-22-06/04.jpg" target="_blank" rel="noopener"><img src="https://tttttttttoko.github.io/by-asome-posts/posts/2026-12-22-06/04.jpg" alt="04.jpg" loading="lazy" style="width:100%;max-width:220px;height:auto;border-radius:8px;border:1px solid #e6e8e4;display:block;"></a><div class="small" style="margin-top:4px;"><b>04.jpg</b> · <a href="https://tttttttttoko.github.io/by-asome-posts/posts/2026-12-22-06/04.jpg" download="04.jpg">다운로드</a> · <a href="https://raw.githubusercontent.com/tttttttttoko/by-asome-posts/main/posts/2026-12-22-06/04.jpg" target="_blank" rel="noopener">raw</a></div></li>
+      <li><a href="https://tttttttttoko.github.io/by-asome-posts/posts/2026-12-22-06/05.jpg" target="_blank" rel="noopener"><img src="https://tttttttttoko.github.io/by-asome-posts/posts/2026-12-22-06/05.jpg" alt="05.jpg" loading="lazy" style="width:100%;max-width:220px;height:auto;border-radius:8px;border:1px solid #e6e8e4;display:block;"></a><div class="small" style="margin-top:4px;"><b>05.jpg</b> · <a href="https://tttttttttoko.github.io/by-asome-posts/posts/2026-12-22-06/05.jpg" download="05.jpg">다운로드</a> · <a href="https://raw.githubusercontent.com/tttttttttoko/by-asome-posts/main/posts/2026-12-22-06/05.jpg" target="_blank" rel="noopener">raw</a></div></li>
+      <li><a href="https://tttttttttoko.github.io/by-asome-posts/posts/2026-12-22-06/06.jpg" target="_blank" rel="noopener"><img src="https://tttttttttoko.github.io/by-asome-posts/posts/2026-12-22-06/06.jpg" alt="06.jpg" loading="lazy" style="width:100%;max-width:220px;height:auto;border-radius:8px;border:1px solid #e6e8e4;display:block;"></a><div class="small" style="margin-top:4px;"><b>06.jpg</b> · <a href="https://tttttttttoko.github.io/by-asome-posts/posts/2026-12-22-06/06.jpg" download="06.jpg">다운로드</a> · <a href="https://raw.githubusercontent.com/tttttttttoko/by-asome-posts/main/posts/2026-12-22-06/06.jpg" target="_blank" rel="noopener">raw</a></div></li>
+  </ul>
+  <ul class="links">
+    <li><a href="https://tttttttttoko.github.io/by-asome-posts/posts/2026-12-22-06/">글 페이지에서 이미지 6장 보기</a></li>
+  </ul>
+
+  <h3>해시태그 (30개)</h3>
+  <div class="tags">
+      <span>#쿠쿠고메큐브</span>
+      <span>#쿠쿠미니김치냉장고</span>
+      <span>#미니김치냉장고</span>
+      <span>#고메큐브41L</span>
+      <span>#CKRCNLL520NW</span>
+      <span>#김치냉장고추천</span>
+      <span>#소형김치냉장고</span>
+      <span>#뚜껑형김치냉장고</span>
+      <span>#서브김치냉장고</span>
+      <span>#주방가전추천</span>
+      <span>#1인가구김치냉장고</span>
+      <span>#신혼부부김치냉장고</span>
+      <span>#자취김치냉장고</span>
+      <span>#미닉스더시프트비교</span>
+      <span>#술장고추천</span>
+      <span>#음료냉장고</span>
+      <span>#밀키트보관</span>
+      <span>#김장김치보관</span>
+      <span>#겨울살림템</span>
+      <span>#살림꿀템</span>
+      <span>#인테리어가전</span>
+      <span>#화이트가전</span>
+      <span>#미니가전추천</span>
+      <span>#쿠쿠전자</span>
+      <span>#쿠쿠미식컬렉션</span>
+      <span>#노블화이트</span>
+      <span>#좁은주방인테리어</span>
+      <span>#육아살림템</span>
+      <span>#주방틈새수납</span>
+      <span>#가전비교</span>
+  </div>
+
+  <h3>원고 전문 (post.txt)</h3>
+  <pre class="post" id="latest-post-text">겨울 김장김치 자리, 폭 37cm면 끝?
+
+큰 김냉 들일 자리 없는데 김치·맥주 다 터지기 직전이면
+폭 37cm짜리 큐브형 하나로 주방 숨통이 확 트이더라고요.
+
+이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다.
+
+무료배송에 네이버페이 최대 적립까지 챙길 수 있는 공식 링크부터 바로 확인해 보세요.
+(여기에 첫 번째 쇼핑 커넥트 링크)
+
+[사진 1]
+
+요즘 김장철 지나면서 김치통 몇 개만 받아 와도
+일반 냉장고에 자리가 진짜 하나도 안 남잖아요ㅠ
+
+그렇다고 40만 원~100만 원대 큰 김냉을 사기엔
+주방 동선 막히고 놓을 데가 너무 애매하더라고요.
+
+그래서 저처럼 틈새 자리 노리는 분들 사이에서
+요즘 제일 자주 언급되는 게 바로 이거예요.
+
+쿠쿠 미식 컬렉션 고메큐브 미니 김치냉장고 41L.
+모델명은 CKR-CNLL520NW, 노블화이트 컬러예요!
+
+✔️ 37cm 초슬림이라 어디든 쏙
+✔️ 김치 말고 주류·밀키트 모드까지 지원
+✔️ 바퀴 달려 있어서 힘 안 들이고 이동 가능
+✔️ 네이버 공식스토어 적립 챙기면 체감 31만 원대
+
+[사진 2]
+
+솔직히 미니 김치냉장고 고를 때 제일 걱정되는 게
+&quot;이게 진짜 김치맛을 잡아주나?&quot; 싶은 거잖아요.
+
+그냥 작고 예쁜 냉장고면 돈 아까운데,
+고메큐브는 인버터 직접냉각에 메탈 쿨링까지 들어갔어요.
+
+뚜껑 쪽에도 메탈 에어커튼이 있어서
+열고 닫을 때 냉기 덜 빠지게 잡아준다는 게 포인트더라고요.
+
+그리고 김치를 엄청 많이 안 먹는 달엔
+주류 모드나 밀키트 모드로 바꿔 쓸 수 있어서
+일 년 내내 방치할 일이 없겠다는 생각이 들었어요.
+
+[사진 3]
+
+맥주캔이랑 김치통이랑 같이 넣는 느낌도 딱 괜찮죠?
+
+안쪽 크기가 가로 28cm, 깊이 41cm, 높이 33cm 정도라
+보통 쓰는 8.7L~9.7L 김치통도 2개쯤은 나란히 들어가요.
+
+물론 10포기씩 김장하는 대가족 메인용은 아니에요.
+그 정도면 그냥 큰 김냉 가시는 게 맞고요ㅎㅎ
+
+1~2인 가구 메인이나
+우리 집처럼 4인 가족인데 &quot;김치+맥주+과일 서브용&quot;으로
+딱 한 칸 더 필요할 때가 진짜 찰떡이에요.
+
+[사진 4]
+
+디자인도 솔직히 한몫 단단히 했어요.
+
+노블화이트 매트 톤이라 주방 냉장고 옆에 둬도 안 튀고,
+거실 소파 옆에 두면 그냥 예쁜 협탁 같더라고요.
+
+무게도 약 16kg이라 설치 기사님 안 부르고
+택배 받아서 코드만 꽂으면 바로 시작할 수 있고요.
+
+바퀴가 달려 있어서 청소할 때 쓱 밀기 편한 것도
+실사용자들이 진짜 좋아하던 부분이에요.
+
+(단, 뚜껑 위로 열어야 해서 위에 올려둔 컵이나 물건은
+열기 전에 꼭 치워야 하는 거! 이거 은근 까먹기 쉬움ㅋㅋ)
+
+[사진 5]
+
+그럼 이제 제일 중요한 단점 얘기!
+
+후기들 꼼꼼히 찾아보니까 아쉬운 점이 딱 3가지로 갈리더라고요.
+
+첫째가 소음이에요.
+&quot;거의 안 들린다&quot;는 분도 많은데,
+예민한 분들은 팬 돌아갈 때 휴대폰 진동 소리처럼 느껴져서
+주방 대신 다용도실이나 세탁실로 옮겼다고도 하더라고요.
+
+그래서 거실·침실 바로 옆에 두기보단
+살짝 떨어뜨려 두는 걸 추천해요.
+
+둘째는 기본 김치통이 없다는 것!
+상세 사진에 통이 보인다고 다 주는 게 아니니까
+집에 있는 김치통 사이즈 먼저 재보시고 주문하셔야 해요.
+
+셋째는 가끔 오른쪽 뚜껑이 미세하게 뜨는 초기 불량 후기가 있어요.
+받자마자 구매확정 누르기 전에
+좌우 틈새랑 전원 켜고 냉기 잘 도는지부터 꼭 확인하세요!
+
+[사진 6]
+
+가격은 오늘(12월 22일) 기준으로 비교해 봤어요.
+
+정가는 549,000원인데,
+쿠쿠 공식몰 일반가는 379,000원,
+쿠팡 연동가는 371,900원대예요.
+
+네이버 쿠쿠전자 공식스토어는 359,000원 무료배송에
+쿠폰이랑 네이버페이 최대 적립까지 끌어모으면
+체감가가 약 31만 원 초반대까지 내려가요!
+
+공식 정품이라 A/S 마음 편하게 받을 수 있고,
+네이버페이 포인트 쌓이는 것까지 치면
+따로 여기저기 비교하느라 시간 쓸 필요가 없겠더라고요.
+
+무료배송 + 적립 혜택 적용되는 공식 링크는 아래에 남겨둘게요.
+(쿠쿠 고메큐브 41L 쇼핑 커넥트 링크)
+
+* 쿠폰·적립 조건은 시점에 따라 달라질 수 있으니 결제창 최종 금액 꼭 확인해 보세요!
+
+#쿠쿠고메큐브 #쿠쿠미니김치냉장고 #미니김치냉장고 #고메큐브41L #CKRCNLL520NW #김치냉장고추천 #소형김치냉장고 #뚜껑형김치냉장고 #서브김치냉장고 #주방가전추천 #1인가구김치냉장고 #신혼부부김치냉장고 #자취김치냉장고 #미닉스더시프트비교 #술장고추천 #음료냉장고 #밀키트보관 #김장김치보관 #겨울살림템 #살림꿀템 #인테리어가전 #화이트가전 #미니가전추천 #쿠쿠전자 #쿠쿠미식컬렉션 #노블화이트 #좁은주방인테리어 #육아살림템 #주방틈새수납 #가전비교
+</pre>
+  <ul class="links">
+    <li><a href="https://tttttttttoko.github.io/by-asome-posts/posts/2026-12-22-06/post.txt">post.txt 열기</a></li>
+    <li><a href="https://raw.githubusercontent.com/tttttttttoko/by-asome-posts/main/posts/2026-12-22-06/post.txt">post.txt raw</a></li>
+  </ul>
+</section>
+
+<section class="card" id="all">
+  <h2>전체 글 목록 (최신순)</h2>
+  <ul class="list">
+    <li><a class="title" href="https://tttttttttoko.github.io/by-asome-posts/posts/2026-12-22-06/">겨울 김장김치 자리, 폭 37cm면 끝?</a><div class="small">2026-12-22 · 06회차 · 쿠쿠 미식 컬렉션 고메큐브 미니 김치냉장고 41L 노블화이트 CKR-CNLL520NW · ready</div><div class="small">2026-12-22-06 · <a href="https://tttttttttoko.github.io/by-asome-posts/posts/2026-12-22-06/post.txt">post.txt</a> · <a href="https://tttttttttoko.github.io/by-asome-posts/posts/2026-12-22-06/meta.json">meta.json</a> · <a href="https://tttttttttoko.github.io/by-asome-posts/posts/2026-12-22-06/01.jpg" target="_blank" rel="noopener">01.jpg</a> <a href="https://tttttttttoko.github.io/by-asome-posts/posts/2026-12-22-06/02.jpg" target="_blank" rel="noopener">02.jpg</a> <a href="https://tttttttttoko.github.io/by-asome-posts/posts/2026-12-22-06/03.jpg" target="_blank" rel="noopener">03.jpg</a> <a href="https://tttttttttoko.github.io/by-asome-posts/posts/2026-12-22-06/04.jpg" target="_blank" rel="noopener">04.jpg</a> <a href="https://tttttttttoko.github.io/by-asome-posts/posts/2026-12-22-06/05.jpg" target="_blank" rel="noopener">05.jpg</a> <a href="https://tttttttttoko.github.io/by-asome-posts/posts/2026-12-22-06/06.jpg" target="_blank" rel="noopener">06.jpg</a></div></li>
+  </ul>
+</section>
+
+<footer>
+  by_asome 공용 창고 · by_asome(살림·육아 꿀템 연구소) 원고·이미지 공용 창고 · 개인정보 없음
+</footer>
+</div>
+</body>
+</html>
