@@ -2,8 +2,8 @@
   "repo": "tttttttttoko/by-asome-posts",
   "base_url": "https://tttttttttoko.github.io/by-asome-posts/",
   "raw_base": "https://raw.githubusercontent.com/tttttttttoko/by-asome-posts/main/",
-  "updated_at": "2026-12-22T08:39:34+09:00",
-  "count": 2,
+  "updated_at": "2026-12-22T12:16:17+09:00",
+  "count": 3,
   "latest": "2026-12-22-celeb",
   "posts": [
     {
@@ -39,6 +39,42 @@
         "posts/2026-12-22-celeb/04.jpg",
         "posts/2026-12-22-celeb/05.jpg",
         "posts/2026-12-22-celeb/06.jpg"
+      ],
+      "hashtag_count": 30
+    },
+    {
+      "id": "2026-12-22-12",
+      "date": "2026-12-22",
+      "slot": "12",
+      "title": "네스프레소에 카누 캡슐을 넣어봤다",
+      "titles": [
+        {
+          "type": "후킹형",
+          "text": "네스프레소에 카누 캡슐을 넣어봤다"
+        },
+        {
+          "type": "검색형",
+          "text": "카누 네스프레소 호환캡슐 가격·맛·적립 비교"
+        },
+        {
+          "type": "질문형",
+          "text": "네스프레소 호환 캡슐, 카누 799원 어떨까?"
+        }
+      ],
+      "product": "카누 네스프레소 호환캡슐 윈터 스노우 10개입 x4 (동서식품 · 카누 공식 브랜드스토어)",
+      "search_keyword": "카누 네스프레소 호환캡슐",
+      "status": "ready",
+      "path": "posts/2026-12-22-12/",
+      "page": "posts/2026-12-22-12/index.html",
+      "post_txt": "posts/2026-12-22-12/post.txt",
+      "meta": "posts/2026-12-22-12/meta.json",
+      "images": [
+        "posts/2026-12-22-12/01.jpg",
+        "posts/2026-12-22-12/02.jpg",
+        "posts/2026-12-22-12/03.jpg",
+        "posts/2026-12-22-12/04.jpg",
+        "posts/2026-12-22-12/05.jpg",
+        "posts/2026-12-22-12/06.jpg"
       ],
       "hashtag_count": 30
     },
