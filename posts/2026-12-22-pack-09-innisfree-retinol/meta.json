@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "2026-12-22-pack-09-innisfree-retinol",
+  "date": "2026-12-22",
+  "slot": "pack",
+  "status": "ready",
+  "product": "이니스프리 레티놀 시카 모공 흔적 앰플 80ml (이니스프리 공식스토어)",
+  "search_keyword": "이니스프리 레티놀 시카 흔적 앰플",
+  "titles": [
+    {
+      "type": "후킹형",
+      "text": "모공 흔적, 레티놀 앰플로 4주 써봤어요"
+    },
+    {
+      "type": "검색형",
+      "text": "이니스프리 레티놀 시카 흔적 앰플 80ml 후기"
+    },
+    {
+      "type": "질문형",
+      "text": "이니스프리 레티놀 앰플 50,920원, 자극 없을까?"
+    }
+  ],
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ],
+  "post_txt": "post.txt",
+  "titles_txt": "titles.txt",
+  "page": "index.html"
+}

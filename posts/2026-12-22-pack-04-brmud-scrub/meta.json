@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "2026-12-22-pack-04-brmud-scrub",
+  "date": "2026-12-22",
+  "slot": "pack",
+  "status": "ready",
+  "product": "비알머드 릴리프 머드 시크릿 바디 스크럽 180g (BRMUD)",
+  "search_keyword": "비알머드 머드 시크릿 바디 스크럽",
+  "titles": [
+    {
+      "type": "후킹형",
+      "text": "겨울 팔뚝 각질, 3분 만에 정리됐어요"
+    },
+    {
+      "type": "검색형",
+      "text": "비알머드 머드 시크릿 바디 스크럽 180g 후기"
+    },
+    {
+      "type": "질문형",
+      "text": "비알머드 바디 스크럽 3만 원대, 쓸 만할까?"
+    }
+  ],
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ],
+  "post_txt": "post.txt",
+  "titles_txt": "titles.txt",
+  "page": "index.html"
+}

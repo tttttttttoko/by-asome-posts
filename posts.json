@@ -2,10 +2,360 @@
   "repo": "tttttttttoko/by-asome-posts",
   "base_url": "https://tttttttttoko.github.io/by-asome-posts/",
   "raw_base": "https://raw.githubusercontent.com/tttttttttoko/by-asome-posts/main/",
-  "updated_at": "2026-12-22T12:16:17+09:00",
-  "count": 3,
-  "latest": "2026-12-22-celeb",
+  "updated_at": "2026-12-22T20:21:26+09:00",
+  "count": 13,
+  "latest": "2026-12-22-pack-10-ohora-care",
   "posts": [
+    {
+      "id": "2026-12-22-pack-10-ohora-care",
+      "date": "2026-12-22",
+      "slot": "pack",
+      "title": "연말 셀프 네일, 3일 고민 끝났어요",
+      "titles": [
+        {
+          "type": "후킹형",
+          "text": "연말 셀프 네일, 3일 고민 끝났어요"
+        },
+        {
+          "type": "검색형",
+          "text": "오호라 프로 네일 강화제 가격·사용법 후기"
+        },
+        {
+          "type": "질문형",
+          "text": "오호라 프로 네일 강화제 17,820원, 효과 있을까?"
+        }
+      ],
+      "product": "오호라 프로 네일 강화제 10ml (+ 라이스 플럼핑 큐티클 세럼)",
+      "search_keyword": "오호라 프로 네일 강화제",
+      "status": "ready",
+      "path": "posts/2026-12-22-pack-10-ohora-care/",
+      "page": "posts/2026-12-22-pack-10-ohora-care/index.html",
+      "post_txt": "posts/2026-12-22-pack-10-ohora-care/post.txt",
+      "meta": "posts/2026-12-22-pack-10-ohora-care/meta.json",
+      "images": [
+        "posts/2026-12-22-pack-10-ohora-care/01.jpg",
+        "posts/2026-12-22-pack-10-ohora-care/02.jpg",
+        "posts/2026-12-22-pack-10-ohora-care/03.jpg",
+        "posts/2026-12-22-pack-10-ohora-care/04.jpg",
+        "posts/2026-12-22-pack-10-ohora-care/05.jpg"
+      ],
+      "hashtag_count": 30
+    },
+    {
+      "id": "2026-12-22-pack-09-innisfree-retinol",
+      "date": "2026-12-22",
+      "slot": "pack",
+      "title": "모공 흔적, 레티놀 앰플로 4주 써봤어요",
+      "titles": [
+        {
+          "type": "후킹형",
+          "text": "모공 흔적, 레티놀 앰플로 4주 써봤어요"
+        },
+        {
+          "type": "검색형",
+          "text": "이니스프리 레티놀 시카 흔적 앰플 80ml 후기"
+        },
+        {
+          "type": "질문형",
+          "text": "이니스프리 레티놀 앰플 50,920원, 자극 없을까?"
+        }
+      ],
+      "product": "이니스프리 레티놀 시카 모공 흔적 앰플 80ml (이니스프리 공식스토어)",
+      "search_keyword": "이니스프리 레티놀 시카 흔적 앰플",
+      "status": "ready",
+      "path": "posts/2026-12-22-pack-09-innisfree-retinol/",
+      "page": "posts/2026-12-22-pack-09-innisfree-retinol/index.html",
+      "post_txt": "posts/2026-12-22-pack-09-innisfree-retinol/post.txt",
+      "meta": "posts/2026-12-22-pack-09-innisfree-retinol/meta.json",
+      "images": [
+        "posts/2026-12-22-pack-09-innisfree-retinol/01.jpg",
+        "posts/2026-12-22-pack-09-innisfree-retinol/02.jpg",
+        "posts/2026-12-22-pack-09-innisfree-retinol/03.jpg",
+        "posts/2026-12-22-pack-09-innisfree-retinol/04.jpg",
+        "posts/2026-12-22-pack-09-innisfree-retinol/05.jpg"
+      ],
+      "hashtag_count": 30
+    },
+    {
+      "id": "2026-12-22-pack-08-laneige-creamskin",
+      "date": "2026-12-22",
+      "slot": "pack",
+      "title": "건조한 겨울, 첫 단계부터 보습 채우기",
+      "titles": [
+        {
+          "type": "후킹형",
+          "text": "건조한 겨울, 첫 단계부터 보습 채우기"
+        },
+        {
+          "type": "검색형",
+          "text": "라네즈 크림 스킨 세라펩타이드 리파이너 후기"
+        },
+        {
+          "type": "질문형",
+          "text": "라네즈 세라펩타이드 크림스킨 26,400원 어떨까?"
+        }
+      ],
+      "product": "라네즈 크림 스킨 세라펩타이드 리파이너 170ml (+170ml 리필 + 세안밴드 세트)",
+      "search_keyword": "라네즈 크림 스킨 세라펩타이드 리파이너",
+      "status": "ready",
+      "path": "posts/2026-12-22-pack-08-laneige-creamskin/",
+      "page": "posts/2026-12-22-pack-08-laneige-creamskin/index.html",
+      "post_txt": "posts/2026-12-22-pack-08-laneige-creamskin/post.txt",
+      "meta": "posts/2026-12-22-pack-08-laneige-creamskin/meta.json",
+      "images": [
+        "posts/2026-12-22-pack-08-laneige-creamskin/01.jpg",
+        "posts/2026-12-22-pack-08-laneige-creamskin/02.jpg",
+        "posts/2026-12-22-pack-08-laneige-creamskin/03.jpg",
+        "posts/2026-12-22-pack-08-laneige-creamskin/04.jpg",
+        "posts/2026-12-22-pack-08-laneige-creamskin/05.jpg"
+      ],
+      "hashtag_count": 30
+    },
+    {
+      "id": "2026-12-22-pack-07-lg-galvanic",
+      "date": "2026-12-22",
+      "slot": "pack",
+      "title": "립스틱처럼 생긴 9만 원대 화잘먹템",
+      "titles": [
+        {
+          "type": "후킹형",
+          "text": "립스틱처럼 생긴 9만 원대 화잘먹템"
+        },
+        {
+          "type": "검색형",
+          "text": "LG 프라엘 갈바닉 부스터 가격·후기 비교"
+        },
+        {
+          "type": "질문형",
+          "text": "LG 프라엘 갈바닉 부스터 96,800원, 효과 있을까?"
+        }
+      ],
+      "product": "LG 프라엘 수퍼폼 갈바닉 부스터 47g (SPD-001 · LG프라엘 공식스토어)",
+      "search_keyword": "LG 프라엘 갈바닉 부스터",
+      "status": "ready",
+      "path": "posts/2026-12-22-pack-07-lg-galvanic/",
+      "page": "posts/2026-12-22-pack-07-lg-galvanic/index.html",
+      "post_txt": "posts/2026-12-22-pack-07-lg-galvanic/post.txt",
+      "meta": "posts/2026-12-22-pack-07-lg-galvanic/meta.json",
+      "images": [
+        "posts/2026-12-22-pack-07-lg-galvanic/01.jpg",
+        "posts/2026-12-22-pack-07-lg-galvanic/02.jpg",
+        "posts/2026-12-22-pack-07-lg-galvanic/03.jpg",
+        "posts/2026-12-22-pack-07-lg-galvanic/04.jpg",
+        "posts/2026-12-22-pack-07-lg-galvanic/05.jpg"
+      ],
+      "hashtag_count": 30
+    },
+    {
+      "id": "2026-12-22-pack-06-cuckoo-ecowhale",
+      "date": "2026-12-22",
+      "slot": "pack",
+      "title": "음식물 쓰레기, 이제 버리러 안 나가요",
+      "titles": [
+        {
+          "type": "후킹형",
+          "text": "음식물 쓰레기, 이제 버리러 안 나가요"
+        },
+        {
+          "type": "검색형",
+          "text": "쿠쿠 에코웨일 큐브 2L 음식물처리기 가격 후기"
+        },
+        {
+          "type": "질문형",
+          "text": "쿠쿠 에코웨일 큐브 2L, 41만 원이면 살 만할까?"
+        }
+      ],
+      "product": "쿠쿠 건조분쇄형 에코웨일 큐브 2L 음식물처리기 CFD-FNL201DCGW (쿠쿠전자 공식스토어)",
+      "search_keyword": "쿠쿠 에코웨일 음식물처리기",
+      "status": "ready",
+      "path": "posts/2026-12-22-pack-06-cuckoo-ecowhale/",
+      "page": "posts/2026-12-22-pack-06-cuckoo-ecowhale/index.html",
+      "post_txt": "posts/2026-12-22-pack-06-cuckoo-ecowhale/post.txt",
+      "meta": "posts/2026-12-22-pack-06-cuckoo-ecowhale/meta.json",
+      "images": [
+        "posts/2026-12-22-pack-06-cuckoo-ecowhale/01.jpg",
+        "posts/2026-12-22-pack-06-cuckoo-ecowhale/02.jpg",
+        "posts/2026-12-22-pack-06-cuckoo-ecowhale/03.jpg",
+        "posts/2026-12-22-pack-06-cuckoo-ecowhale/04.jpg",
+        "posts/2026-12-22-pack-06-cuckoo-ecowhale/05.jpg"
+      ],
+      "hashtag_count": 30
+    },
+    {
+      "id": "2026-12-22-pack-05-dove-scrub",
+      "date": "2026-12-22",
+      "slot": "pack",
+      "title": "생크림 같은 스크럽, 일본서 사온 이유",
+      "titles": [
+        {
+          "type": "후킹형",
+          "text": "생크림 같은 스크럽, 일본서 사온 이유"
+        },
+        {
+          "type": "검색형",
+          "text": "도브 크리미 바디 스크럽 298g 가격·향 비교"
+        },
+        {
+          "type": "질문형",
+          "text": "도브 크리미 스크럽 14,300원, 어떤 향 살까?"
+        }
+      ],
+      "product": "도브 크리미 바디 스크럽 298g (일본 도브)",
+      "search_keyword": "도브 크리미 바디 스크럽",
+      "status": "ready",
+      "path": "posts/2026-12-22-pack-05-dove-scrub/",
+      "page": "posts/2026-12-22-pack-05-dove-scrub/index.html",
+      "post_txt": "posts/2026-12-22-pack-05-dove-scrub/post.txt",
+      "meta": "posts/2026-12-22-pack-05-dove-scrub/meta.json",
+      "images": [
+        "posts/2026-12-22-pack-05-dove-scrub/01.jpg",
+        "posts/2026-12-22-pack-05-dove-scrub/02.jpg",
+        "posts/2026-12-22-pack-05-dove-scrub/03.jpg",
+        "posts/2026-12-22-pack-05-dove-scrub/04.jpg",
+        "posts/2026-12-22-pack-05-dove-scrub/05.jpg"
+      ],
+      "hashtag_count": 30
+    },
+    {
+      "id": "2026-12-22-pack-04-brmud-scrub",
+      "date": "2026-12-22",
+      "slot": "pack",
+      "title": "겨울 팔뚝 각질, 3분 만에 정리됐어요",
+      "titles": [
+        {
+          "type": "후킹형",
+          "text": "겨울 팔뚝 각질, 3분 만에 정리됐어요"
+        },
+        {
+          "type": "검색형",
+          "text": "비알머드 머드 시크릿 바디 스크럽 180g 후기"
+        },
+        {
+          "type": "질문형",
+          "text": "비알머드 바디 스크럽 3만 원대, 쓸 만할까?"
+        }
+      ],
+      "product": "비알머드 릴리프 머드 시크릿 바디 스크럽 180g (BRMUD)",
+      "search_keyword": "비알머드 머드 시크릿 바디 스크럽",
+      "status": "ready",
+      "path": "posts/2026-12-22-pack-04-brmud-scrub/",
+      "page": "posts/2026-12-22-pack-04-brmud-scrub/index.html",
+      "post_txt": "posts/2026-12-22-pack-04-brmud-scrub/post.txt",
+      "meta": "posts/2026-12-22-pack-04-brmud-scrub/meta.json",
+      "images": [
+        "posts/2026-12-22-pack-04-brmud-scrub/01.jpg",
+        "posts/2026-12-22-pack-04-brmud-scrub/02.jpg",
+        "posts/2026-12-22-pack-04-brmud-scrub/03.jpg",
+        "posts/2026-12-22-pack-04-brmud-scrub/04.jpg",
+        "posts/2026-12-22-pack-04-brmud-scrub/05.jpg"
+      ],
+      "hashtag_count": 30
+    },
+    {
+      "id": "2026-12-22-pack-03-thewhoo-lip",
+      "date": "2026-12-22",
+      "slot": "pack",
+      "title": "40대 립밤, 이거 하나로 바꿨어요",
+      "titles": [
+        {
+          "type": "후킹형",
+          "text": "40대 립밤, 이거 하나로 바꿨어요"
+        },
+        {
+          "type": "검색형",
+          "text": "더후 에센셜 립 글로우밤 가격·컬러·후기"
+        },
+        {
+          "type": "질문형",
+          "text": "더후 립 글로우밤 37,350원, 10컬러 뽑기?"
+        }
+      ],
+      "product": "더후 에센셜 립 글로우밤 3.3g (+앰플 10ml)",
+      "search_keyword": "더후 에센셜 립 글로우밤",
+      "status": "ready",
+      "path": "posts/2026-12-22-pack-03-thewhoo-lip/",
+      "page": "posts/2026-12-22-pack-03-thewhoo-lip/index.html",
+      "post_txt": "posts/2026-12-22-pack-03-thewhoo-lip/post.txt",
+      "meta": "posts/2026-12-22-pack-03-thewhoo-lip/meta.json",
+      "images": [
+        "posts/2026-12-22-pack-03-thewhoo-lip/01.jpg",
+        "posts/2026-12-22-pack-03-thewhoo-lip/02.jpg",
+        "posts/2026-12-22-pack-03-thewhoo-lip/03.jpg",
+        "posts/2026-12-22-pack-03-thewhoo-lip/04.jpg",
+        "posts/2026-12-22-pack-03-thewhoo-lip/05.jpg"
+      ],
+      "hashtag_count": 30
+    },
+    {
+      "id": "2026-12-22-pack-02-samsung-ai-combo",
+      "date": "2026-12-22",
+      "slot": "pack",
+      "title": "빨래 한 번에 끝내는 300만원대 가전",
+      "titles": [
+        {
+          "type": "후킹형",
+          "text": "빨래 한 번에 끝내는 300만원대 가전"
+        },
+        {
+          "type": "검색형",
+          "text": "삼성 비스포크 AI콤보 WD80H25THY 가격 비교"
+        },
+        {
+          "type": "질문형",
+          "text": "세탁건조 일체형, 338만 원이면 살 만할까?"
+        }
+      ],
+      "product": "삼성 비스포크 AI콤보 WD80H25THY (세탁 25kg + 건조 18kg · 삼성공식인증점 회산디지털)",
+      "search_keyword": "삼성 비스포크 AI콤보",
+      "status": "ready",
+      "path": "posts/2026-12-22-pack-02-samsung-ai-combo/",
+      "page": "posts/2026-12-22-pack-02-samsung-ai-combo/index.html",
+      "post_txt": "posts/2026-12-22-pack-02-samsung-ai-combo/post.txt",
+      "meta": "posts/2026-12-22-pack-02-samsung-ai-combo/meta.json",
+      "images": [
+        "posts/2026-12-22-pack-02-samsung-ai-combo/01.jpg",
+        "posts/2026-12-22-pack-02-samsung-ai-combo/02.jpg",
+        "posts/2026-12-22-pack-02-samsung-ai-combo/03.jpg",
+        "posts/2026-12-22-pack-02-samsung-ai-combo/04.jpg",
+        "posts/2026-12-22-pack-02-samsung-ai-combo/05.jpg"
+      ],
+      "hashtag_count": 30
+    },
+    {
+      "id": "2026-12-22-pack-01-vikan",
+      "date": "2026-12-22",
+      "slot": "pack",
+      "title": "욕실 물때 이 솔 하나로 끝냈어요",
+      "titles": [
+        {
+          "type": "후킹형",
+          "text": "욕실 물때 이 솔 하나로 끝냈어요"
+        },
+        {
+          "type": "검색형",
+          "text": "바이칸 테이블솔 미디움 가격·후기 정리"
+        },
+        {
+          "type": "질문형",
+          "text": "바이칸 테이블솔 14,300원, 쓸 만할까?"
+        }
+      ],
+      "product": "바이칸 테이블솔(미디움) (바이칸 공식스토어)",
+      "search_keyword": "바이칸 테이블솔",
+      "status": "ready",
+      "path": "posts/2026-12-22-pack-01-vikan/",
+      "page": "posts/2026-12-22-pack-01-vikan/index.html",
+      "post_txt": "posts/2026-12-22-pack-01-vikan/post.txt",
+      "meta": "posts/2026-12-22-pack-01-vikan/meta.json",
+      "images": [
+        "posts/2026-12-22-pack-01-vikan/01.jpg",
+        "posts/2026-12-22-pack-01-vikan/02.jpg",
+        "posts/2026-12-22-pack-01-vikan/03.jpg",
+        "posts/2026-12-22-pack-01-vikan/04.jpg",
+        "posts/2026-12-22-pack-01-vikan/05.jpg"
+      ],
+      "hashtag_count": 30
+    },
     {
       "id": "2026-12-22-celeb",
       "date": "2026-12-22",

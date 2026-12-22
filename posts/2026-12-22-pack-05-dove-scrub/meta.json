@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "2026-12-22-pack-05-dove-scrub",
+  "date": "2026-12-22",
+  "slot": "pack",
+  "status": "ready",
+  "product": "도브 크리미 바디 스크럽 298g (일본 도브)",
+  "search_keyword": "도브 크리미 바디 스크럽",
+  "titles": [
+    {
+      "type": "후킹형",
+      "text": "생크림 같은 스크럽, 일본서 사온 이유"
+    },
+    {
+      "type": "검색형",
+      "text": "도브 크리미 바디 스크럽 298g 가격·향 비교"
+    },
+    {
+      "type": "질문형",
+      "text": "도브 크리미 스크럽 14,300원, 어떤 향 살까?"
+    }
+  ],
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ],
+  "post_txt": "post.txt",
+  "titles_txt": "titles.txt",
+  "page": "index.html"
+}

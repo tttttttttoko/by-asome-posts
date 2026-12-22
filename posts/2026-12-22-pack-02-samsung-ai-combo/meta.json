@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "2026-12-22-pack-02-samsung-ai-combo",
+  "date": "2026-12-22",
+  "slot": "pack",
+  "status": "ready",
+  "product": "삼성 비스포크 AI콤보 WD80H25THY (세탁 25kg + 건조 18kg · 삼성공식인증점 회산디지털)",
+  "search_keyword": "삼성 비스포크 AI콤보",
+  "titles": [
+    {
+      "type": "후킹형",
+      "text": "빨래 한 번에 끝내는 300만원대 가전"
+    },
+    {
+      "type": "검색형",
+      "text": "삼성 비스포크 AI콤보 WD80H25THY 가격 비교"
+    },
+    {
+      "type": "질문형",
+      "text": "세탁건조 일체형, 338만 원이면 살 만할까?"
+    }
+  ],
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ],
+  "post_txt": "post.txt",
+  "titles_txt": "titles.txt",
+  "page": "index.html"
+}
