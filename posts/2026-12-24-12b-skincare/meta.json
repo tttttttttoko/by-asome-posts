@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "2026-12-24-12b-skincare",
+  "date": "2026-12-24",
+  "slot": "12",
+  "status": "ready",
+  "product": "달바 화이트 트러플 퍼스트 스프레이 세럼 1+1 vs 에스트라 아토베리어 365 크림 3개 기획",
+  "brand": "달바 / 에스트라",
+  "search_keyword": "달바 화이트 트러플 퍼스트 스프레이 세럼 / 에스트라 아토베리어365 크림",
+  "note": "비교 3세트 2/3 (스킨케어) · 제휴링크 2곳 포함 · 대표 카드 00_cover_sage.png + 사진 01~05.jpg",
+  "titles": [
+    {
+      "type": "후킹형",
+      "text": "달바 vs 에스트라, 겨울엔 뭐가 맞을까"
+    },
+    {
+      "type": "검색형",
+      "text": "달바 스프레이 세럼 1+1 vs 에스트라 아토베리어365 크림 3개 가격·후기"
+    },
+    {
+      "type": "질문형",
+      "text": "승무원 미스트와 아토베리어365, 겨울엔 어느 쪽이 맞을까?"
+    }
+  ],
+  "images": [
+    "00_cover_sage.png",
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ],
+  "post_txt": "post.txt",
+  "titles_txt": "titles.txt",
+  "page": "index.html"
+}

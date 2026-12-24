@@ -2,10 +2,118 @@
   "repo": "tttttttttoko/by-asome-posts",
   "base_url": "https://tttttttttoko.github.io/by-asome-posts/",
   "raw_base": "https://raw.githubusercontent.com/tttttttttoko/by-asome-posts/main/",
-  "updated_at": "2026-12-23T06:15:35+09:00",
-  "count": 14,
-  "latest": "2026-12-23-06",
+  "updated_at": "2026-12-24T12:34:43+09:00",
+  "count": 17,
+  "latest": "2026-12-24-12c-compat",
   "posts": [
+    {
+      "id": "2026-12-24-12c-compat",
+      "date": "2026-12-24",
+      "slot": "12",
+      "title": "다이슨·로보락 호환, 정품보다 얼마나 쌀까",
+      "titles": [
+        {
+          "type": "후킹형",
+          "text": "다이슨·로보락 호환, 정품보다 얼마나 쌀까"
+        },
+        {
+          "type": "검색형",
+          "text": "다이슨 V10·V11·V12 호환 필터·로보락 S10 MaxV Ultra 호환 먼지봉투 가격 비교"
+        },
+        {
+          "type": "질문형",
+          "text": "다이슨 호환 필터 6,100원, 정품 대신 써도 괜찮을까?"
+        }
+      ],
+      "product": "다이슨 V10·V11·V12 호환 필터 vs 로보락 S10 MaxV Ultra 호환 먼지봉투",
+      "search_keyword": "다이슨 호환 필터 / 로보락 호환 먼지봉투",
+      "status": "ready",
+      "path": "posts/2026-12-24-12c-compat/",
+      "page": "posts/2026-12-24-12c-compat/index.html",
+      "post_txt": "posts/2026-12-24-12c-compat/post.txt",
+      "meta": "posts/2026-12-24-12c-compat/meta.json",
+      "images": [
+        "posts/2026-12-24-12c-compat/00_cover_sage.png",
+        "posts/2026-12-24-12c-compat/01.jpg",
+        "posts/2026-12-24-12c-compat/02.jpg",
+        "posts/2026-12-24-12c-compat/03.jpg",
+        "posts/2026-12-24-12c-compat/04.jpg",
+        "posts/2026-12-24-12c-compat/05.jpg"
+      ],
+      "hashtag_count": 30
+    },
+    {
+      "id": "2026-12-24-12b-skincare",
+      "date": "2026-12-24",
+      "slot": "12",
+      "title": "달바 vs 에스트라, 겨울엔 뭐가 맞을까",
+      "titles": [
+        {
+          "type": "후킹형",
+          "text": "달바 vs 에스트라, 겨울엔 뭐가 맞을까"
+        },
+        {
+          "type": "검색형",
+          "text": "달바 스프레이 세럼 1+1 vs 에스트라 아토베리어365 크림 3개 가격·후기"
+        },
+        {
+          "type": "질문형",
+          "text": "승무원 미스트와 아토베리어365, 겨울엔 어느 쪽이 맞을까?"
+        }
+      ],
+      "product": "달바 화이트 트러플 퍼스트 스프레이 세럼 1+1 vs 에스트라 아토베리어 365 크림 3개 기획",
+      "search_keyword": "달바 화이트 트러플 퍼스트 스프레이 세럼 / 에스트라 아토베리어365 크림",
+      "status": "ready",
+      "path": "posts/2026-12-24-12b-skincare/",
+      "page": "posts/2026-12-24-12b-skincare/index.html",
+      "post_txt": "posts/2026-12-24-12b-skincare/post.txt",
+      "meta": "posts/2026-12-24-12b-skincare/meta.json",
+      "images": [
+        "posts/2026-12-24-12b-skincare/00_cover_sage.png",
+        "posts/2026-12-24-12b-skincare/01.jpg",
+        "posts/2026-12-24-12b-skincare/02.jpg",
+        "posts/2026-12-24-12b-skincare/03.jpg",
+        "posts/2026-12-24-12b-skincare/04.jpg",
+        "posts/2026-12-24-12b-skincare/05.jpg"
+      ],
+      "hashtag_count": 30
+    },
+    {
+      "id": "2026-12-24-12a-lip",
+      "date": "2026-12-24",
+      "slot": "12",
+      "title": "디올 립밤 vs 더후 립밤, 4만원의 차이",
+      "titles": [
+        {
+          "type": "후킹형",
+          "text": "디올 립밤 vs 더후 립밤, 4만원의 차이"
+        },
+        {
+          "type": "검색형",
+          "text": "디올 어딕트 립 글로우 025 서울스칼렛 vs 더후 에센셜 립 글로우밤 3.3g 가격·후기"
+        },
+        {
+          "type": "질문형",
+          "text": "립밤 4만원대, 디올이 더 좋을까 더후가 더 좋을까?"
+        }
+      ],
+      "product": "디올 어딕트 립 글로우 025 서울스칼렛 vs 더후 에센셜 립 글로우밤 3.3g",
+      "search_keyword": "디올 어딕트 립 글로우 025 서울스칼렛 / 더후 에센셜 립 글로우밤",
+      "status": "ready",
+      "path": "posts/2026-12-24-12a-lip/",
+      "page": "posts/2026-12-24-12a-lip/index.html",
+      "post_txt": "posts/2026-12-24-12a-lip/post.txt",
+      "meta": "posts/2026-12-24-12a-lip/meta.json",
+      "images": [
+        "posts/2026-12-24-12a-lip/00_cover_sage.png",
+        "posts/2026-12-24-12a-lip/01.jpg",
+        "posts/2026-12-24-12a-lip/02.jpg",
+        "posts/2026-12-24-12a-lip/03.jpg",
+        "posts/2026-12-24-12a-lip/04.jpg",
+        "posts/2026-12-24-12a-lip/05.jpg"
+      ],
+      "hashtag_count": 30
+    },
     {
       "id": "2026-12-23-06",
       "date": "2026-12-23",

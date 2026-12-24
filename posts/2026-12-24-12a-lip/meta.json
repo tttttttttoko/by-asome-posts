@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "2026-12-24-12a-lip",
+  "date": "2026-12-24",
+  "slot": "12",
+  "status": "ready",
+  "product": "디올 어딕트 립 글로우 025 서울스칼렛 vs 더후 에센셜 립 글로우밤 3.3g",
+  "brand": "디올 / 더후",
+  "search_keyword": "디올 어딕트 립 글로우 025 서울스칼렛 / 더후 에센셜 립 글로우밤",
+  "note": "비교 3세트 1/3 (립밤) · 제휴링크 2곳 포함 · 대표 카드 00_cover_sage.png + 사진 01~05.jpg",
+  "titles": [
+    {
+      "type": "후킹형",
+      "text": "디올 립밤 vs 더후 립밤, 4만원의 차이"
+    },
+    {
+      "type": "검색형",
+      "text": "디올 어딕트 립 글로우 025 서울스칼렛 vs 더후 에센셜 립 글로우밤 3.3g 가격·후기"
+    },
+    {
+      "type": "질문형",
+      "text": "립밤 4만원대, 디올이 더 좋을까 더후가 더 좋을까?"
+    }
+  ],
+  "images": [
+    "00_cover_sage.png",
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ],
+  "post_txt": "post.txt",
+  "titles_txt": "titles.txt",
+  "page": "index.html"
+}

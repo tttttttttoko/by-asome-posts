@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "2026-12-24-12c-compat",
+  "date": "2026-12-24",
+  "slot": "12",
+  "status": "ready",
+  "product": "다이슨 V10·V11·V12 호환 필터 vs 로보락 S10 MaxV Ultra 호환 먼지봉투",
+  "brand": "다이슨 / 로보락",
+  "search_keyword": "다이슨 호환 필터 / 로보락 호환 먼지봉투",
+  "note": "비교 3세트 3/3 (정품 vs 호환 소모품) · 제휴링크 4곳 포함 · 대표 카드 00_cover_sage.png + 사진 01~05.jpg",
+  "titles": [
+    {
+      "type": "후킹형",
+      "text": "다이슨·로보락 호환, 정품보다 얼마나 쌀까"
+    },
+    {
+      "type": "검색형",
+      "text": "다이슨 V10·V11·V12 호환 필터·로보락 S10 MaxV Ultra 호환 먼지봉투 가격 비교"
+    },
+    {
+      "type": "질문형",
+      "text": "다이슨 호환 필터 6,100원, 정품 대신 써도 괜찮을까?"
+    }
+  ],
+  "images": [
+    "00_cover_sage.png",
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ],
+  "post_txt": "post.txt",
+  "titles_txt": "titles.txt",
+  "page": "index.html"
+}
