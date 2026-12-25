@@ -2,10 +2,48 @@
   "repo": "tttttttttoko/by-asome-posts",
   "base_url": "https://tttttttttoko.github.io/by-asome-posts/",
   "raw_base": "https://raw.githubusercontent.com/tttttttttoko/by-asome-posts/main/",
-  "updated_at": "2026-12-24T12:34:43+09:00",
-  "count": 17,
-  "latest": "2026-12-24-12c-compat",
+  "updated_at": "2026-12-25T10:25:17+09:00",
+  "count": 18,
+  "latest": "2026-12-25-fukuoka-baby-onsen-hotels",
   "posts": [
+    {
+      "id": "2026-12-25-fukuoka-baby-onsen-hotels",
+      "date": "2026-12-25",
+      "slot": "10",
+      "title": "후쿠오카 아기랑 대욕장 호텔 3곳 비교",
+      "titles": [
+        {
+          "type": "후킹형",
+          "text": "후쿠오카 아기랑 대욕장 호텔 3곳 비교"
+        },
+        {
+          "type": "검색형",
+          "text": "아기랑 후쿠오카 대욕장 호텔, 3곳 정리"
+        },
+        {
+          "type": "질문형",
+          "text": "후쿠오카 대욕장 호텔, 아기랑 가기 좋은 3곳"
+        }
+      ],
+      "product": "후쿠오카 아기랑 대욕장 호텔 3곳 비교 (칸데오 호텔 후쿠오카 텐진 · 도미 인 프리미엄 하카타·캐널시티 앞 · 미쓰이 가든 호텔 후쿠오카 기온)",
+      "search_keyword": "후쿠오카 아기랑 대욕장 호텔 / 칸데오 호텔 후쿠오카 텐진 / 도미 인 프리미엄 하카타 캐널시티 앞 / 미쓰이 가든 호텔 후쿠오카 기온",
+      "status": "ready",
+      "path": "posts/2026-12-25-fukuoka-baby-onsen-hotels/",
+      "page": "posts/2026-12-25-fukuoka-baby-onsen-hotels/index.html",
+      "post_txt": "posts/2026-12-25-fukuoka-baby-onsen-hotels/post.txt",
+      "meta": "posts/2026-12-25-fukuoka-baby-onsen-hotels/meta.json",
+      "images": [
+        "posts/2026-12-25-fukuoka-baby-onsen-hotels/00_cover_sage.png",
+        "posts/2026-12-25-fukuoka-baby-onsen-hotels/01.jpg",
+        "posts/2026-12-25-fukuoka-baby-onsen-hotels/02.jpg",
+        "posts/2026-12-25-fukuoka-baby-onsen-hotels/03.jpg",
+        "posts/2026-12-25-fukuoka-baby-onsen-hotels/04.jpg",
+        "posts/2026-12-25-fukuoka-baby-onsen-hotels/05.jpg",
+        "posts/2026-12-25-fukuoka-baby-onsen-hotels/06.jpg",
+        "posts/2026-12-25-fukuoka-baby-onsen-hotels/99_summary_compare.png"
+      ],
+      "hashtag_count": 30
+    },
     {
       "id": "2026-12-24-12c-compat",
       "date": "2026-12-24",
