@@ -2,10 +2,41 @@
   "repo": "tttttttttoko/by-asome-posts",
   "base_url": "https://tttttttttoko.github.io/by-asome-posts/",
   "raw_base": "https://raw.githubusercontent.com/tttttttttoko/by-asome-posts/main/",
-  "updated_at": "2026-12-26T16:25:33+09:00",
-  "count": 25,
-  "latest": "2026-12-26-06f-apple-pencil-tips",
+  "updated_at": "2026-12-26T19:31:16+09:00",
+  "count": 26,
+  "latest": "2026-12-26-webtoon-best5",
   "posts": [
+    {
+      "id": "2026-12-26-webtoon-best5",
+      "date": "2026-12-28",
+      "slot": "예정",
+      "title": "네웹 4,732회차 상위 3.4%가 말아 주는 연말 정주행 웹툰 베스트 5 (+번외 1편)",
+      "titles": [
+        {
+          "type": "후킹형",
+          "text": "네웹 4,732회차 상위 3.4%가 말아 주는 연말 정주행 웹툰 베스트 5 (+번외 1편)"
+        },
+        {
+          "type": "검색형",
+          "text": "네이버웹툰 추천 연말 정주행 베스트 5 (+번외 절대회귀) · 회귀수선전·마도전생기·절대검감·영업 천재가 되었다·엄마를 만나러 가는 길"
+        },
+        {
+          "type": "질문형",
+          "text": "연휴에 뭐 볼까? 네이버웹툰 4,732회차 찐이 고른 정주행 베스트 5"
+        }
+      ],
+      "product": "연말 정주행 네이버웹툰 베스트 5 (+번외 1편) — 회귀수선전·마도전생기·절대검감·영업 천재가 되었다·엄마를 만나러 가는 길·번외 절대회귀",
+      "search_keyword": "네이버웹툰 추천 / 연말 웹툰 추천 / 웹툰 정주행",
+      "status": "scheduled",
+      "path": "posts/2026-12-26-webtoon-best5/",
+      "page": "posts/2026-12-26-webtoon-best5/index.html",
+      "post_txt": "posts/2026-12-26-webtoon-best5/post.txt",
+      "meta": "posts/2026-12-26-webtoon-best5/meta.json",
+      "images": [
+        "posts/2026-12-26-webtoon-best5/00_cover_johndoelist.png"
+      ],
+      "hashtag_count": 19
+    },
     {
       "id": "2026-12-26-06f-apple-pencil-tips",
       "date": "2026-12-26",
