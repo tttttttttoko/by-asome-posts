@@ -2,8 +2,8 @@
   "repo": "tttttttttoko/by-asome-posts",
   "base_url": "https://tttttttttoko.github.io/by-asome-posts/",
   "raw_base": "https://raw.githubusercontent.com/tttttttttoko/by-asome-posts/main/",
-  "updated_at": "2026-12-26T09:44:44+09:00",
-  "count": 24,
+  "updated_at": "2026-12-26T15:54:13+09:00",
+  "count": 25,
   "latest": "2026-12-26-06f-apple-pencil-tips",
   "posts": [
     {
@@ -191,6 +191,37 @@
         "posts/2026-12-26-06a-illiyoon-cetaphil/00_cover_sage.png"
       ],
       "hashtag_count": 33
+    },
+    {
+      "id": "2026-12-25-whiff-deodorizer-gift",
+      "date": "2026-12-25",
+      "slot": "21",
+      "title": "위프(WHIFF) 고체 탈취제 내돈내산 후기｜크리스마스 가족 선물로 4개 사고 사은품까지 받은 썰",
+      "titles": [
+        {
+          "type": "후킹형",
+          "text": "위프(WHIFF) 고체 탈취제 내돈내산 후기｜크리스마스 가족 선물로 4개 사고 사은품까지 받은 썰"
+        },
+        {
+          "type": "검색형",
+          "text": "위프 고체 탈취제 가족 선물 추천 · 화이트 300g·무드박스 가격 정리"
+        },
+        {
+          "type": "질문형",
+          "text": "유재석 탈취제 위프, 크리스마스 가족 선물로 괜찮을까?"
+        }
+      ],
+      "product": "위프(WHIFF) 고체 탈취제 (화이트 300g · 딥브라운 180g) — 크리스마스 가족 선물 내돈내산 후기",
+      "search_keyword": "위프 고체 탈취제 / 위프 탈취제 / 유재석 탈취제",
+      "status": "ready",
+      "path": "posts/2026-12-25-whiff-deodorizer-gift/",
+      "page": "posts/2026-12-25-whiff-deodorizer-gift/index.html",
+      "post_txt": "posts/2026-12-25-whiff-deodorizer-gift/post.txt",
+      "meta": "posts/2026-12-25-whiff-deodorizer-gift/meta.json",
+      "images": [
+        "posts/2026-12-25-whiff-deodorizer-gift/00_cover_sage.png"
+      ],
+      "hashtag_count": 32
     },
     {
       "id": "2026-12-25-fukuoka-baby-onsen-hotels",
