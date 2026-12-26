@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "2026-12-26-06e-toothbrush-heads",
+  "date": "2026-12-26",
+  "slot": "06",
+  "status": "ready",
+  "product": "오랄비 CrossAction 정품 칫솔모 4개 vs 호환 16개입 · 필립스 소닉케어 C2 8개입 vs 온비유 호환 16개입",
+  "brand": "오랄비 / 필립스 소닉케어",
+  "search_keyword": "오랄비 CrossAction 칫솔모 / 오랄비 호환 칫솔모 / 필립스 소닉케어 C2 칫솔모 / 필립스 호환 칫솔모",
+  "note": "비교 6세트 5/6 (정품 vs 호환 칫솔모) · 제휴링크 4곳 포함 · 대표 카드 00_cover_sage.png",
+  "titles": [
+    {
+      "type": "후킹형",
+      "text": "오랄비 칫솔모 정품 vs 호환, 19배 차이"
+    },
+    {
+      "type": "검색형",
+      "text": "오랄비 CrossAction 정품 칫솔모 4개 vs 호환 16개 가격 비교"
+    },
+    {
+      "type": "질문형",
+      "text": "칫솔모 1개 16,695원 vs 868원, 뭐가 다를까?"
+    }
+  ],
+  "images": [
+    "00_cover_sage.png"
+  ],
+  "post_txt": "post.txt",
+  "titles_txt": "titles.txt",
+  "page": "index.html"
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "2026-12-26-06c-bioderma-aestura",
+  "date": "2026-12-26",
+  "slot": "06",
+  "status": "ready",
+  "product": "바이오더마 아토덤 울트라 크림 500ml×2 vs 에스트라 아토베리어365 크림 80ml×3 기획",
+  "brand": "바이오더마 / 에스트라",
+  "search_keyword": "바이오더마 아토덤 울트라 크림 / 에스트라 아토베리어365 크림",
+  "note": "비교 6세트 3/6 (보습크림) · 제휴링크 2곳 포함 · 대표 카드 00_cover_sage.png",
+  "titles": [
+    {
+      "type": "후킹형",
+      "text": "바이오더마·에스트라, 100ml당 7.4배"
+    },
+    {
+      "type": "검색형",
+      "text": "바이오더마 아토덤 크림 500ml×2 vs 에스트라 아토베리어365 가격 비교"
+    },
+    {
+      "type": "질문형",
+      "text": "크림 100ml당 3,898원 vs 28,667원, 뭘 살까?"
+    }
+  ],
+  "images": [
+    "00_cover_sage.png"
+  ],
+  "post_txt": "post.txt",
+  "titles_txt": "titles.txt",
+  "page": "index.html"
+}

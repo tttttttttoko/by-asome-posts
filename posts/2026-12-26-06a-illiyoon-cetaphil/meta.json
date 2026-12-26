@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "2026-12-26-06a-illiyoon-cetaphil",
+  "date": "2026-12-26",
+  "slot": "06",
+  "status": "ready",
+  "product": "일리윤 세라마이드 아토 인텐시브 로션 350ml vs 세타필 모이스춰라이징 로션 591ml",
+  "brand": "일리윤 / 세타필",
+  "search_keyword": "일리윤 세라마이드 아토 인텐시브 로션 / 세타필 모이스춰라이징 로션",
+  "note": "비교 6세트 1/6 (바디로션) · 제휴링크 2곳 포함 · 대표 카드 00_cover_sage.png",
+  "titles": [
+    {
+      "type": "후킹형",
+      "text": "일리윤 vs 세타필, 100ml당 1,850원"
+    },
+    {
+      "type": "검색형",
+      "text": "일리윤 세라마이드 아토 로션 vs 세타필 모이스춰라이징 로션 가격 비교"
+    },
+    {
+      "type": "질문형",
+      "text": "바디로션 350ml vs 591ml, 같은 값이면 뭐가 남을까?"
+    }
+  ],
+  "images": [
+    "00_cover_sage.png"
+  ],
+  "post_txt": "post.txt",
+  "titles_txt": "titles.txt",
+  "page": "index.html"
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "2026-12-26-06f-apple-pencil-tips",
+  "date": "2026-12-26",
+  "slot": "06",
+  "status": "ready",
+  "product": "Apple Pencil 팁 4개 팩 vs 낼나 마이테크 메탈 펜촉 2개입",
+  "brand": "Apple / 낼나",
+  "search_keyword": "Apple Pencil 팁 / 낼나 메탈 펜촉",
+  "note": "비교 6세트 6/6 (애플펜슬 펜촉 정품 vs 메탈) · 제휴링크 2곳 포함 · 대표 카드 00_cover_sage.png",
+  "titles": [
+    {
+      "type": "후킹형",
+      "text": "애플펜슬 팁 vs 낼나, 1개당 1,050원"
+    },
+    {
+      "type": "검색형",
+      "text": "Apple Pencil 팁 4개 팩 vs 낼나 마이테크 메탈 펜촉 2개입 가격 비교"
+    },
+    {
+      "type": "질문형",
+      "text": "애플펜슬 펜촉 정품 4개 28,000원 vs 메탈 2개 11,900원 뭐가 쌀까?"
+    }
+  ],
+  "images": [
+    "00_cover_sage.png"
+  ],
+  "post_txt": "post.txt",
+  "titles_txt": "titles.txt",
+  "page": "index.html"
+}

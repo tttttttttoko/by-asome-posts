@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "2026-12-26-06d-sulwhasoo-thewhoo",
+  "date": "2026-12-26",
+  "slot": "06",
+  "status": "ready",
+  "product": "설화수 윤조에센스 6세대 90ml 기획세트 vs 더후 비첩 자생 에센스 50ml",
+  "brand": "설화수 / 더후",
+  "search_keyword": "설화수 윤조에센스 6세대 / 더후 비첩 자생 에센스",
+  "note": "비교 6세트 4/6 (프리미엄 에센스) · 제휴링크 2곳 포함 · 대표 카드 00_cover_sage.png",
+  "titles": [
+    {
+      "type": "후킹형",
+      "text": "설화수 vs 더후, 10ml당 2만원 차이"
+    },
+    {
+      "type": "검색형",
+      "text": "설화수 윤조에센스 90ml vs 더후 비첩 자생 에센스 50ml 가격 비교"
+    },
+    {
+      "type": "질문형",
+      "text": "15만원대 더후 vs 9만원대 설화수, 어느 쪽이 남을까?"
+    }
+  ],
+  "images": [
+    "00_cover_sage.png"
+  ],
+  "post_txt": "post.txt",
+  "titles_txt": "titles.txt",
+  "page": "index.html"
+}
