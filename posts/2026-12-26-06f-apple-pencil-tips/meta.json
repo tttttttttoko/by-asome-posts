@@ -7,7 +7,7 @@
   "product": "Apple Pencil 팁 4개 팩 vs 낼나 마이테크 메탈 펜촉 2개입",
   "brand": "Apple / 낼나",
   "search_keyword": "Apple Pencil 팁 / 낼나 메탈 펜촉",
-  "note": "비교 6세트 6/6 (애플펜슬 펜촉 정품 vs 메탈) · 제휴링크 2곳 포함 · 대표 카드 00_cover_sage.png",
+  "note": "비교 6세트 6/6 (애플펜슬 펜촉 정품 vs 메탈) · 제휴링크 2곳 포함 · 대표 카드 00_cover_sage.png + 사진 01~05.jpg",
   "titles": [
     {
       "type": "후킹형",
@@ -23,7 +23,12 @@
     }
   ],
   "images": [
-    "00_cover_sage.png"
+    "00_cover_sage.png",
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
   ],
   "post_txt": "post.txt",
   "titles_txt": "titles.txt",

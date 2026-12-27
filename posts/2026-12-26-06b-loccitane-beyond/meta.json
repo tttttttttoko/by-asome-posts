@@ -7,7 +7,7 @@
   "product": "록시땅 시어버터 드라이 스킨 핸드크림 150ml vs 비욘드 클래식 핸드크림 딥모이스처 30ml+30ml",
   "brand": "록시땅 / 비욘드",
   "search_keyword": "록시땅 시어버터 핸드크림 / 비욘드 클래식 핸드크림 딥모이스처",
-  "note": "비교 6세트 2/6 (핸드크림) · 제휴링크 2곳 포함 · 대표 카드 00_cover_sage.png",
+  "note": "비교 6세트 2/6 (핸드크림) · 제휴링크 2곳 포함 · 대표 카드 00_cover_sage.png + 사진 01~04.jpg",
   "titles": [
     {
       "type": "후킹형",
@@ -23,7 +23,11 @@
     }
   ],
   "images": [
-    "00_cover_sage.png"
+    "00_cover_sage.png",
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg"
   ],
   "post_txt": "post.txt",
   "titles_txt": "titles.txt",

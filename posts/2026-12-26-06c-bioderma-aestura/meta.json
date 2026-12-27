@@ -7,7 +7,7 @@
   "product": "바이오더마 아토덤 울트라 크림 500ml×2 vs 에스트라 아토베리어365 크림 80ml×3 기획",
   "brand": "바이오더마 / 에스트라",
   "search_keyword": "바이오더마 아토덤 울트라 크림 / 에스트라 아토베리어365 크림",
-  "note": "비교 6세트 3/6 (보습크림) · 제휴링크 2곳 포함 · 대표 카드 00_cover_sage.png",
+  "note": "비교 6세트 3/6 (보습크림) · 제휴링크 2곳 포함 · 대표 카드 00_cover_sage.png + 사진 01~04.jpg",
   "titles": [
     {
       "type": "후킹형",
@@ -23,7 +23,11 @@
     }
   ],
   "images": [
-    "00_cover_sage.png"
+    "00_cover_sage.png",
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg"
   ],
   "post_txt": "post.txt",
   "titles_txt": "titles.txt",

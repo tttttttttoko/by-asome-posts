@@ -2,7 +2,7 @@
   "repo": "tttttttttoko/by-asome-posts",
   "base_url": "https://tttttttttoko.github.io/by-asome-posts/",
   "raw_base": "https://raw.githubusercontent.com/tttttttttoko/by-asome-posts/main/",
-  "updated_at": "2026-12-26T19:31:16+09:00",
+  "updated_at": "2026-12-27T22:10:48+09:00",
   "count": 26,
   "latest": "2026-12-26-webtoon-best5",
   "posts": [
@@ -64,7 +64,12 @@
       "post_txt": "posts/2026-12-26-06f-apple-pencil-tips/post.txt",
       "meta": "posts/2026-12-26-06f-apple-pencil-tips/meta.json",
       "images": [
-        "posts/2026-12-26-06f-apple-pencil-tips/00_cover_sage.png"
+        "posts/2026-12-26-06f-apple-pencil-tips/00_cover_sage.png",
+        "posts/2026-12-26-06f-apple-pencil-tips/01.jpg",
+        "posts/2026-12-26-06f-apple-pencil-tips/02.jpg",
+        "posts/2026-12-26-06f-apple-pencil-tips/03.jpg",
+        "posts/2026-12-26-06f-apple-pencil-tips/04.jpg",
+        "posts/2026-12-26-06f-apple-pencil-tips/05.jpg"
       ],
       "hashtag_count": 37
     },
@@ -95,7 +100,12 @@
       "post_txt": "posts/2026-12-26-06e-toothbrush-heads/post.txt",
       "meta": "posts/2026-12-26-06e-toothbrush-heads/meta.json",
       "images": [
-        "posts/2026-12-26-06e-toothbrush-heads/00_cover_sage.png"
+        "posts/2026-12-26-06e-toothbrush-heads/00_cover_sage.png",
+        "posts/2026-12-26-06e-toothbrush-heads/01.jpg",
+        "posts/2026-12-26-06e-toothbrush-heads/02.jpg",
+        "posts/2026-12-26-06e-toothbrush-heads/03.jpg",
+        "posts/2026-12-26-06e-toothbrush-heads/04.jpg",
+        "posts/2026-12-26-06e-toothbrush-heads/05.jpg"
       ],
       "hashtag_count": 32
     },
@@ -126,7 +136,12 @@
       "post_txt": "posts/2026-12-26-06d-sulwhasoo-thewhoo/post.txt",
       "meta": "posts/2026-12-26-06d-sulwhasoo-thewhoo/meta.json",
       "images": [
-        "posts/2026-12-26-06d-sulwhasoo-thewhoo/00_cover_sage.png"
+        "posts/2026-12-26-06d-sulwhasoo-thewhoo/00_cover_sage.png",
+        "posts/2026-12-26-06d-sulwhasoo-thewhoo/01.jpg",
+        "posts/2026-12-26-06d-sulwhasoo-thewhoo/02.jpg",
+        "posts/2026-12-26-06d-sulwhasoo-thewhoo/03.jpg",
+        "posts/2026-12-26-06d-sulwhasoo-thewhoo/04.jpg",
+        "posts/2026-12-26-06d-sulwhasoo-thewhoo/05.jpg"
       ],
       "hashtag_count": 31
     },
@@ -157,7 +172,11 @@
       "post_txt": "posts/2026-12-26-06c-bioderma-aestura/post.txt",
       "meta": "posts/2026-12-26-06c-bioderma-aestura/meta.json",
       "images": [
-        "posts/2026-12-26-06c-bioderma-aestura/00_cover_sage.png"
+        "posts/2026-12-26-06c-bioderma-aestura/00_cover_sage.png",
+        "posts/2026-12-26-06c-bioderma-aestura/01.jpg",
+        "posts/2026-12-26-06c-bioderma-aestura/02.jpg",
+        "posts/2026-12-26-06c-bioderma-aestura/03.jpg",
+        "posts/2026-12-26-06c-bioderma-aestura/04.jpg"
       ],
       "hashtag_count": 32
     },
@@ -188,7 +207,11 @@
       "post_txt": "posts/2026-12-26-06b-loccitane-beyond/post.txt",
       "meta": "posts/2026-12-26-06b-loccitane-beyond/meta.json",
       "images": [
-        "posts/2026-12-26-06b-loccitane-beyond/00_cover_sage.png"
+        "posts/2026-12-26-06b-loccitane-beyond/00_cover_sage.png",
+        "posts/2026-12-26-06b-loccitane-beyond/01.jpg",
+        "posts/2026-12-26-06b-loccitane-beyond/02.jpg",
+        "posts/2026-12-26-06b-loccitane-beyond/03.jpg",
+        "posts/2026-12-26-06b-loccitane-beyond/04.jpg"
       ],
       "hashtag_count": 31
     },
@@ -219,7 +242,12 @@
       "post_txt": "posts/2026-12-26-06a-illiyoon-cetaphil/post.txt",
       "meta": "posts/2026-12-26-06a-illiyoon-cetaphil/meta.json",
       "images": [
-        "posts/2026-12-26-06a-illiyoon-cetaphil/00_cover_sage.png"
+        "posts/2026-12-26-06a-illiyoon-cetaphil/00_cover_sage.png",
+        "posts/2026-12-26-06a-illiyoon-cetaphil/01.jpg",
+        "posts/2026-12-26-06a-illiyoon-cetaphil/02.jpg",
+        "posts/2026-12-26-06a-illiyoon-cetaphil/03.jpg",
+        "posts/2026-12-26-06a-illiyoon-cetaphil/04.jpg",
+        "posts/2026-12-26-06a-illiyoon-cetaphil/05.jpg"
       ],
       "hashtag_count": 33
     },

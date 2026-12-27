@@ -7,7 +7,7 @@
   "product": "일리윤 세라마이드 아토 인텐시브 로션 350ml vs 세타필 모이스춰라이징 로션 591ml",
   "brand": "일리윤 / 세타필",
   "search_keyword": "일리윤 세라마이드 아토 인텐시브 로션 / 세타필 모이스춰라이징 로션",
-  "note": "비교 6세트 1/6 (바디로션) · 제휴링크 2곳 포함 · 대표 카드 00_cover_sage.png",
+  "note": "비교 6세트 1/6 (바디로션) · 제휴링크 2곳 포함 · 대표 카드 00_cover_sage.png + 사진 01~05.jpg",
   "titles": [
     {
       "type": "후킹형",
@@ -23,7 +23,12 @@
     }
   ],
   "images": [
-    "00_cover_sage.png"
+    "00_cover_sage.png",
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
   ],
   "post_txt": "post.txt",
   "titles_txt": "titles.txt",
