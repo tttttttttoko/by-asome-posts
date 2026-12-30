@@ -2,10 +2,48 @@
   "repo": "tttttttttoko/by-asome-posts",
   "base_url": "https://tttttttttoko.github.io/by-asome-posts/",
   "raw_base": "https://raw.githubusercontent.com/tttttttttoko/by-asome-posts/main/",
-  "updated_at": "2026-12-27T22:10:48+09:00",
-  "count": 26,
-  "latest": "2026-12-26-webtoon-best5",
+  "updated_at": "2026-12-30T09:31:21+09:00",
+  "count": 27,
+  "latest": "2026-12-29-trip-danang",
   "posts": [
+    {
+      "id": "2026-12-29-trip-danang",
+      "date": "2026-12-29",
+      "slot": "10",
+      "title": "다낭 아기랑 키즈풀 리조트 3곳 비교",
+      "titles": [
+        {
+          "type": "후킹형",
+          "text": "다낭 아기랑 키즈풀 리조트 3곳 비교"
+        },
+        {
+          "type": "검색형",
+          "text": "아기랑 다낭 키즈풀 리조트, 3곳 정리"
+        },
+        {
+          "type": "질문형",
+          "text": "다낭 키즈풀 리조트, 아기랑 가기 좋은 3곳"
+        }
+      ],
+      "product": "다낭 아기랑 키즈풀 리조트 3곳 비교 (하얏트 리젠시 다낭 리조트 앤 스파 · 푸라마 리조트 다낭 · 다낭 메리어트 리조트 앤 스파)",
+      "search_keyword": "다낭 아기랑 키즈풀 리조트 / 하얏트 리젠시 다낭 리조트 앤 스파 / 푸라마 리조트 다낭 / 다낭 메리어트 리조트 앤 스파",
+      "status": "ready",
+      "path": "posts/2026-12-29-trip-danang/",
+      "page": "posts/2026-12-29-trip-danang/index.html",
+      "post_txt": "posts/2026-12-29-trip-danang/post.txt",
+      "meta": "posts/2026-12-29-trip-danang/meta.json",
+      "images": [
+        "posts/2026-12-29-trip-danang/00_cover_sage.png",
+        "posts/2026-12-29-trip-danang/01.jpg",
+        "posts/2026-12-29-trip-danang/02.jpg",
+        "posts/2026-12-29-trip-danang/03.jpg",
+        "posts/2026-12-29-trip-danang/04.jpg",
+        "posts/2026-12-29-trip-danang/05.jpg",
+        "posts/2026-12-29-trip-danang/06.jpg",
+        "posts/2026-12-29-trip-danang/99_summary_compare.png"
+      ],
+      "hashtag_count": 30
+    },
     {
       "id": "2026-12-26-webtoon-best5",
       "date": "2026-12-28",
