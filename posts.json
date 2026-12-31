@@ -2,7 +2,7 @@
   "repo": "tttttttttoko/by-asome-posts",
   "base_url": "https://tttttttttoko.github.io/by-asome-posts/",
   "raw_base": "https://raw.githubusercontent.com/tttttttttoko/by-asome-posts/main/",
-  "updated_at": "2026-12-31T14:22:55+09:00",
+  "updated_at": "2026-12-31T17:34:38+09:00",
   "count": 51,
   "latest": "2027-01-01-12-starbucks-dolce",
   "posts": [
@@ -33,7 +33,12 @@
       "post_txt": "posts/2027-01-01-12-starbucks-dolce/post.txt",
       "meta": "posts/2027-01-01-12-starbucks-dolce/meta.json",
       "images": [
-        "posts/2027-01-01-12-starbucks-dolce/00_cover_sage.png"
+        "posts/2027-01-01-12-starbucks-dolce/00_cover_sage.png",
+        "posts/2027-01-01-12-starbucks-dolce/01_page_top.png",
+        "posts/2027-01-01-12-starbucks-dolce/02_page_detail.png",
+        "posts/2027-01-01-12-starbucks-dolce/03_card_price.png",
+        "posts/2027-01-01-12-starbucks-dolce/04_card_check.png",
+        "posts/2027-01-01-12-starbucks-dolce/05_card_tips.png"
       ],
       "hashtag_count": 30
     },
@@ -64,7 +69,12 @@
       "post_txt": "posts/2027-01-01-06-ts-shampoo/post.txt",
       "meta": "posts/2027-01-01-06-ts-shampoo/meta.json",
       "images": [
-        "posts/2027-01-01-06-ts-shampoo/00_cover_sage.png"
+        "posts/2027-01-01-06-ts-shampoo/00_cover_sage.png",
+        "posts/2027-01-01-06-ts-shampoo/01_page_top.png",
+        "posts/2027-01-01-06-ts-shampoo/02_page_detail.png",
+        "posts/2027-01-01-06-ts-shampoo/03_card_price.png",
+        "posts/2027-01-01-06-ts-shampoo/04_card_check.png",
+        "posts/2027-01-01-06-ts-shampoo/05_card_tips.png"
       ],
       "hashtag_count": 30
     },
@@ -131,7 +141,12 @@
       "post_txt": "posts/2026-12-31-12-bespoke-jet-bag/post.txt",
       "meta": "posts/2026-12-31-12-bespoke-jet-bag/meta.json",
       "images": [
-        "posts/2026-12-31-12-bespoke-jet-bag/00_cover_sage.png"
+        "posts/2026-12-31-12-bespoke-jet-bag/00_cover_sage.png",
+        "posts/2026-12-31-12-bespoke-jet-bag/01_page_top.png",
+        "posts/2026-12-31-12-bespoke-jet-bag/02_page_detail.png",
+        "posts/2026-12-31-12-bespoke-jet-bag/03_card_price.png",
+        "posts/2026-12-31-12-bespoke-jet-bag/04_card_check.png",
+        "posts/2026-12-31-12-bespoke-jet-bag/05_card_tips.png"
       ],
       "hashtag_count": 30
     },
@@ -162,7 +177,12 @@
       "post_txt": "posts/2026-12-31-06-aesop-duet/post.txt",
       "meta": "posts/2026-12-31-06-aesop-duet/meta.json",
       "images": [
-        "posts/2026-12-31-06-aesop-duet/00_cover_sage.png"
+        "posts/2026-12-31-06-aesop-duet/00_cover_sage.png",
+        "posts/2026-12-31-06-aesop-duet/01_page_top.png",
+        "posts/2026-12-31-06-aesop-duet/02_page_detail.png",
+        "posts/2026-12-31-06-aesop-duet/03_card_price.png",
+        "posts/2026-12-31-06-aesop-duet/04_card_check.png",
+        "posts/2026-12-31-06-aesop-duet/05_card_tips.png"
       ],
       "hashtag_count": 30
     },
