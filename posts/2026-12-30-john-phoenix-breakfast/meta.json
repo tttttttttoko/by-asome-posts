@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "2026-12-30-john-phoenix-breakfast",
+  "date": "2026-12-30",
+  "slot": "17",
+  "blog": "johndoelist",
+  "status": "ready",
+  "product": "휘닉스 아일랜드 제주 조식 코지 (12월 현장결제 특가)",
+  "brand": "휘닉스 아일랜드 제주",
+  "search_keyword": "휘닉스 아일랜드 조식 / 코지 조식 뷔페 / 제주 조식 뷔페",
+  "note": "내돈내산 후기 · B411호 투숙 기준 · 해시태그 30개(16:48 별도 발송분으로 교체) · 2026-12-30 발행 완료(유나님 확인)",
+  "titles": [
+    {
+      "type": "후킹형",
+      "text": "휘닉스 아일랜드 제주 조식 코지 후기 (12월 현장결제 특가, 글라스하우스 산책까지)"
+    },
+    {
+      "type": "검색형",
+      "text": "휘닉스 아일랜드 조식 코지 · 제주 조식 뷔페 · 12월 현장결제 특가"
+    },
+    {
+      "type": "질문형",
+      "text": "휘닉스 아일랜드 조식 코지, 12월 현장결제 특가 얼마? 먹어볼 만할까?"
+    }
+  ],
+  "images": [
+    "00_cover_johndoelist.png"
+  ],
+  "post_txt": "post.txt",
+  "titles_txt": "titles.txt",
+  "page": "index.html"
+}

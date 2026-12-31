@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "2026-12-22-john-bottle",
+  "date": "2026-12-22",
+  "slot": "08",
+  "blog": "johndoelist",
+  "status": "ready",
+  "product": "7세 유치원·초등 원터치 물병 3종 비교 (모즈스웨덴·날진 OTF 키즈·모슈)",
+  "brand": "모즈스웨덴 / 날진 / 모슈",
+  "search_keyword": "모즈스웨덴 원터치 키즈 보틀",
+  "note": "순수 후기 (제휴·대가성 링크 없음) · 모즈스웨덴 · 날진 OTF 키즈 · 모슈 뉴 원터치",
+  "titles": [
+    {
+      "type": "후킹형",
+      "text": "7세 유치원·초등 원터치 물병 3종 비교"
+    },
+    {
+      "type": "검색형",
+      "text": "7세 원터치 물병 비교 · 모즈스웨덴 · 날진 OTF 키즈 · 모슈 뉴 원터치"
+    },
+    {
+      "type": "질문형",
+      "text": "유치원·초등 입학 물병, 모즈스웨덴·날진·모슈 중 뭘 살까?"
+    }
+  ],
+  "images": [
+    "00_cover_johndoelist.png"
+  ],
+  "post_txt": "post.txt",
+  "titles_txt": "titles.txt",
+  "page": "index.html"
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "2026-12-23-john-aquaplanet-food",
+  "date": "2026-12-23",
+  "slot": "08",
+  "blog": "johndoelist",
+  "status": "draft",
+  "product": "아쿠아플래닛 주변 맛집 & 아이랑 코스 (구글 평점)",
+  "brand": "금돗 / 제주로운청해원 / 섭지코지 / 유민 아르누보 뮤지엄",
+  "search_keyword": "성산 섭지코지 맛집 구글평점",
+  "note": "순수 정보성 (구글 지도 평점·리뷰수 12-23 실측) · 금돗 4.9 · 제주로운청해원 4.8 · 섭지코지 · 유민뮤지엄",
+  "titles": [
+    {
+      "type": "후킹형",
+      "text": "아쿠아플래닛 주변 맛집 & 아이랑 코스 (구글 평점)"
+    },
+    {
+      "type": "검색형",
+      "text": "성산·섭지코지 맛집 구글 평점 정리 · 아쿠아플래닛 주변 아이랑 코스"
+    },
+    {
+      "type": "질문형",
+      "text": "아쿠아플래닛 다녀와서 뭐 먹지? 주변 맛집·코스 평점 비교"
+    }
+  ],
+  "images": [
+    "00_cover_johndoelist.png"
+  ],
+  "post_txt": "post.txt",
+  "titles_txt": "titles.txt",
+  "page": "index.html"
+}

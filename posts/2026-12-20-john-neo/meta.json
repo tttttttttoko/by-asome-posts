@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "2026-12-20-john-neo",
+  "date": "2026-12-20",
+  "slot": "오후",
+  "blog": "johndoelist",
+  "status": "ready",
+  "product": "네오 크래프트 자석블럭",
+  "brand": "네오 크래프트",
+  "search_keyword": "네오 크래프트 자석블럭",
+  "note": "안토 서울 원고도 같은 날 전달 · 레고 좋아하는 아이 기준 수정본 · 원고 전문은 채팅 전달분(공용 창고 미보관)",
+  "titles": [
+    {
+      "type": "후킹형",
+      "text": "네오 크래프트 자석블럭"
+    },
+    {
+      "type": "검색형",
+      "text": "네오 크래프트 자석블럭 후기 · 레고 좋아하는 아이 기준 수정본"
+    },
+    {
+      "type": "질문형",
+      "text": "레고 좋아하는 아이, 네오 크래프트 자석블럭 괜찮을까?"
+    }
+  ],
+  "images": [],
+  "post_txt": "post.txt",
+  "titles_txt": "titles.txt",
+  "page": "index.html"
+}

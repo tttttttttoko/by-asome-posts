@@ -2,10 +2,233 @@
   "repo": "tttttttttoko/by-asome-posts",
   "base_url": "https://tttttttttoko.github.io/by-asome-posts/",
   "raw_base": "https://raw.githubusercontent.com/tttttttttoko/by-asome-posts/main/",
-  "updated_at": "2026-12-30T18:56:15+09:00",
-  "count": 27,
-  "latest": "2026-12-29-trip-danang",
+  "updated_at": "2026-12-31T12:39:48+09:00",
+  "count": 47,
+  "latest": "2026-12-31-john-aquaplanet-family-discount",
   "posts": [
+    {
+      "id": "2026-12-31-john-aquaplanet-family-discount",
+      "date": "2026-12-31",
+      "slot": "예약",
+      "title": "아쿠아플래닛 제주 가족 할인 총정리｜3대 가족·휘닉스 20% vs NOL 35,500원, 4인·5인 비용 비교 (2026.12.30 실측)",
+      "titles": [
+        {
+          "type": "후킹형",
+          "text": "아쿠아플래닛 제주 가족 할인 총정리｜3대 가족·휘닉스 20% vs NOL 35,500원, 4인·5인 비용 비교 (2026.12.30 실측)"
+        },
+        {
+          "type": "검색형",
+          "text": "아쿠아플래닛 제주 할인 총정리 · 3대 가족 20%·휘닉스 20%·NOL 35,500원 비교"
+        },
+        {
+          "type": "질문형",
+          "text": "아쿠아플래닛 제주 입장권, 4인·5인 어디서 사야 제일 싸게 살까?"
+        }
+      ],
+      "product": "아쿠아플래닛 제주 가족 할인 총정리 (3대 가족·휘닉스 20% vs NOL 35,500원, 4인·5인 비용 비교)",
+      "search_keyword": "아쿠아플래닛 제주 할인 / 아쿠아플래닛 제주 3대 가족 할인 / 아쿠아플래닛 제주 입장권 가격",
+      "status": "scheduled",
+      "path": "posts/2026-12-31-john-aquaplanet-family-discount/",
+      "page": "posts/2026-12-31-john-aquaplanet-family-discount/index.html",
+      "post_txt": "posts/2026-12-31-john-aquaplanet-family-discount/post.txt",
+      "meta": "posts/2026-12-31-john-aquaplanet-family-discount/meta.json",
+      "images": [
+        "posts/2026-12-31-john-aquaplanet-family-discount/00_cover_johndoelist.png",
+        "posts/2026-12-31-john-aquaplanet-family-discount/01_prices.png",
+        "posts/2026-12-31-john-aquaplanet-family-discount/02_discounts.png",
+        "posts/2026-12-31-john-aquaplanet-family-discount/03_shows.png",
+        "posts/2026-12-31-john-aquaplanet-family-discount/04_route.png",
+        "posts/2026-12-31-john-aquaplanet-family-discount/05_parking_checklist.png"
+      ],
+      "hashtag_count": 30
+    },
+    {
+      "id": "2026-12-30-john-yearend-tax-2027",
+      "date": "2026-12-30",
+      "slot": "초안",
+      "title": "2027 연말정산 맞벌이 공제 몰아주기｜초등 저학년 예체능 학원비·자녀세액공제·신용카드 한도 총정리 (2026년 귀속)",
+      "titles": [
+        {
+          "type": "후킹형",
+          "text": "2027 연말정산 맞벌이 공제 몰아주기｜초등 저학년 예체능 학원비·자녀세액공제·신용카드 한도 총정리 (2026년 귀속)"
+        },
+        {
+          "type": "검색형",
+          "text": "2027 연말정산 맞벌이 공제 몰아주기 · 초등 저학년 예체능 학원비·자녀세액공제·신용카드 한도"
+        },
+        {
+          "type": "질문형",
+          "text": "맞벌이 연말정산, 자녀 공제는 누가 받는 게 유리할까?"
+        }
+      ],
+      "product": "2027 연말정산 맞벌이 공제 몰아주기 (초등 저학년 예체능 학원비·자녀세액공제·신용카드 한도 총정리)",
+      "search_keyword": "2027 연말정산 / 맞벌이 연말정산 공제 몰아주기 / 초등 저학년 예체능 학원비 교육비 공제",
+      "status": "draft",
+      "path": "posts/2026-12-30-john-yearend-tax-2027/",
+      "page": "posts/2026-12-30-john-yearend-tax-2027/index.html",
+      "post_txt": "posts/2026-12-30-john-yearend-tax-2027/post.txt",
+      "meta": "posts/2026-12-30-john-yearend-tax-2027/meta.json",
+      "images": [
+        "posts/2026-12-30-john-yearend-tax-2027/00_cover_johndoelist.png",
+        "posts/2026-12-30-john-yearend-tax-2027/01_schedule.png",
+        "posts/2026-12-30-john-yearend-tax-2027/02_arts_academy.png",
+        "posts/2026-12-30-john-yearend-tax-2027/03_card_limit.png",
+        "posts/2026-12-30-john-yearend-tax-2027/04_dual_income.png",
+        "posts/2026-12-30-john-yearend-tax-2027/05_2026_vs_2027.png"
+      ],
+      "hashtag_count": 30
+    },
+    {
+      "id": "2026-12-30-john-remicon",
+      "date": "2026-12-30",
+      "slot": "초안",
+      "title": "제주 대형카페 레미콘(REMICON) 방문 후기 (화북이동 주차 편한 베이커리 카페, 메뉴·가격 정리)",
+      "titles": [
+        {
+          "type": "후킹형",
+          "text": "제주 대형카페 레미콘(REMICON) 방문 후기 (화북이동 주차 편한 베이커리 카페, 메뉴·가격 정리)"
+        },
+        {
+          "type": "검색형",
+          "text": "제주 레미콘 카페 · 화북이동 대형카페 · 메뉴·가격·주차 정리"
+        },
+        {
+          "type": "질문형",
+          "text": "제주공항 근처 주차 편한 대형카페, 레미콘 가볼 만할까?"
+        }
+      ],
+      "product": "제주 대형카페 레미콘(REMICON) (화북이동 베이커리 카페)",
+      "search_keyword": "제주 레미콘 카페 / 화북이동 카페 / 제주 대형카페",
+      "status": "draft",
+      "path": "posts/2026-12-30-john-remicon/",
+      "page": "posts/2026-12-30-john-remicon/index.html",
+      "post_txt": "posts/2026-12-30-john-remicon/post.txt",
+      "meta": "posts/2026-12-30-john-remicon/meta.json",
+      "images": [],
+      "hashtag_count": 30
+    },
+    {
+      "id": "2026-12-30-john-phoenix-pool",
+      "date": "2026-12-30",
+      "slot": "17",
+      "title": "휘닉스 아일랜드 제주 사계절 온수풀 수영장 후기 (겨울 야외풀 온도, 수건·어메니티 체크)",
+      "titles": [
+        {
+          "type": "후킹형",
+          "text": "휘닉스 아일랜드 제주 사계절 온수풀 수영장 후기 (겨울 야외풀 온도, 수건·어메니티 체크)"
+        },
+        {
+          "type": "검색형",
+          "text": "휘닉스 아일랜드 수영장 · 제주 사계절 온수풀 · 겨울 야외풀 후기"
+        },
+        {
+          "type": "질문형",
+          "text": "겨울 제주 휘닉스 수영장, 야외풀 온도 괜찮을까?"
+        }
+      ],
+      "product": "휘닉스 아일랜드 제주 사계절 온수풀 수영장",
+      "search_keyword": "휘닉스 아일랜드 수영장 / 제주 사계절 온수풀 / 제주 겨울 수영장",
+      "status": "ready",
+      "path": "posts/2026-12-30-john-phoenix-pool/",
+      "page": "posts/2026-12-30-john-phoenix-pool/index.html",
+      "post_txt": "posts/2026-12-30-john-phoenix-pool/post.txt",
+      "meta": "posts/2026-12-30-john-phoenix-pool/meta.json",
+      "images": [
+        "posts/2026-12-30-john-phoenix-pool/00_cover_johndoelist.png"
+      ],
+      "hashtag_count": 30
+    },
+    {
+      "id": "2026-12-30-john-phoenix-kids",
+      "date": "2026-12-31",
+      "slot": "예약",
+      "title": "제주 아이랑 숙소 휘닉스 아일랜드 키즈 플레이 라운지 솔직 후기 (투숙객 무료, 레이저쇼 어때?)",
+      "titles": [
+        {
+          "type": "후킹형",
+          "text": "제주 아이랑 숙소 휘닉스 아일랜드 키즈 플레이 라운지 솔직 후기 (투숙객 무료, 레이저쇼 어때?)"
+        },
+        {
+          "type": "검색형",
+          "text": "휘닉스 아일랜드 키즈 플레이 라운지 · 제주 키즈카페 · 투숙객 무료 후기"
+        },
+        {
+          "type": "질문형",
+          "text": "휘닉스 아일랜드 키즈 플레이 라운지, 투숙객 무료일까? 레이저쇼는 어때?"
+        }
+      ],
+      "product": "휘닉스 아일랜드 제주 키즈 플레이 라운지 (투숙객 무료)",
+      "search_keyword": "휘닉스 키즈 플레이 라운지 / 제주 키즈카페 / 휘닉스 아일랜드 아이랑",
+      "status": "scheduled",
+      "path": "posts/2026-12-30-john-phoenix-kids/",
+      "page": "posts/2026-12-30-john-phoenix-kids/index.html",
+      "post_txt": "posts/2026-12-30-john-phoenix-kids/post.txt",
+      "meta": "posts/2026-12-30-john-phoenix-kids/meta.json",
+      "images": [
+        "posts/2026-12-30-john-phoenix-kids/00_cover_johndoelist.png"
+      ],
+      "hashtag_count": 30
+    },
+    {
+      "id": "2026-12-30-john-phoenix-breakfast",
+      "date": "2026-12-30",
+      "slot": "17",
+      "title": "휘닉스 아일랜드 제주 조식 코지 후기 (12월 현장결제 특가, 글라스하우스 산책까지)",
+      "titles": [
+        {
+          "type": "후킹형",
+          "text": "휘닉스 아일랜드 제주 조식 코지 후기 (12월 현장결제 특가, 글라스하우스 산책까지)"
+        },
+        {
+          "type": "검색형",
+          "text": "휘닉스 아일랜드 조식 코지 · 제주 조식 뷔페 · 12월 현장결제 특가"
+        },
+        {
+          "type": "질문형",
+          "text": "휘닉스 아일랜드 조식 코지, 12월 현장결제 특가 얼마? 먹어볼 만할까?"
+        }
+      ],
+      "product": "휘닉스 아일랜드 제주 조식 코지 (12월 현장결제 특가)",
+      "search_keyword": "휘닉스 아일랜드 조식 / 코지 조식 뷔페 / 제주 조식 뷔페",
+      "status": "ready",
+      "path": "posts/2026-12-30-john-phoenix-breakfast/",
+      "page": "posts/2026-12-30-john-phoenix-breakfast/index.html",
+      "post_txt": "posts/2026-12-30-john-phoenix-breakfast/post.txt",
+      "meta": "posts/2026-12-30-john-phoenix-breakfast/meta.json",
+      "images": [
+        "posts/2026-12-30-john-phoenix-breakfast/00_cover_johndoelist.png"
+      ],
+      "hashtag_count": 30
+    },
+    {
+      "id": "2026-12-30-john-jeju-museum-kids",
+      "date": "2026-12-30",
+      "slot": "초안",
+      "title": "국립제주박물관 어린이박물관 무료 방문 정보 (예약 없이 자유관람, 운영시간·휴관일 정리)",
+      "titles": [
+        {
+          "type": "후킹형",
+          "text": "국립제주박물관 어린이박물관 무료 방문 정보 (예약 없이 자유관람, 운영시간·휴관일 정리)"
+        },
+        {
+          "type": "검색형",
+          "text": "국립제주박물관 어린이박물관 · 제주 어린이박물관 · 무료·자유관람"
+        },
+        {
+          "type": "질문형",
+          "text": "제주 아이랑 실내 코스, 국립제주박물관 어린이박물관 무료로 갈 수 있을까?"
+        }
+      ],
+      "product": "국립제주박물관 어린이박물관 (무료·예약 없이 자유관람)",
+      "search_keyword": "국립제주박물관 어린이박물관 / 제주 어린이박물관 / 제주 실내 아이랑",
+      "status": "draft",
+      "path": "posts/2026-12-30-john-jeju-museum-kids/",
+      "page": "posts/2026-12-30-john-jeju-museum-kids/index.html",
+      "post_txt": "posts/2026-12-30-john-jeju-museum-kids/post.txt",
+      "meta": "posts/2026-12-30-john-jeju-museum-kids/meta.json",
+      "images": [],
+      "hashtag_count": 30
+    },
     {
       "id": "2026-12-29-trip-danang",
       "date": "2026-12-29",
@@ -45,6 +268,130 @@
       "hashtag_count": 30
     },
     {
+      "id": "2026-12-27-john-wish-temples",
+      "date": "2026-12-27",
+      "slot": "19",
+      "title": "연초 소원 비는 절 모음 BEST 6｜관악산 연주대·보문사·갓바위·낙산사 홍련암·해동용궁사·제주 관음사 (2027 정미년)",
+      "titles": [
+        {
+          "type": "후킹형",
+          "text": "연초 소원 비는 절 모음 BEST 6｜관악산 연주대·보문사·갓바위·낙산사 홍련암·해동용궁사·제주 관음사 (2027 정미년)"
+        },
+        {
+          "type": "검색형",
+          "text": "연초 소원 비는 절 · 새해 소원 빌기 좋은 사찰 6곳 · 2027 정미년"
+        },
+        {
+          "type": "질문형",
+          "text": "2027년 새해 소원, 어느 절에서 비는 게 좋을까?"
+        }
+      ],
+      "product": "연초 소원 비는 절 모음 BEST 6 (2027 정미년)",
+      "search_keyword": "연초 소원 비는 절 / 새해 소원 비는 곳 / 기도 명당",
+      "status": "ready",
+      "path": "posts/2026-12-27-john-wish-temples/",
+      "page": "posts/2026-12-27-john-wish-temples/index.html",
+      "post_txt": "posts/2026-12-27-john-wish-temples/post.txt",
+      "meta": "posts/2026-12-27-john-wish-temples/meta.json",
+      "images": [
+        "posts/2026-12-27-john-wish-temples/00_cover_johndoelist.png"
+      ],
+      "hashtag_count": 30
+    },
+    {
+      "id": "2026-12-27-john-undated-diary-3way",
+      "date": "2026-12-27",
+      "slot": "19",
+      "title": "만년 다이어리 추천 3종 (유튜버 추천 기준)｜호보니치 데이프리·미도리 MD 노트·오롤리데이 종이 평량·가격 비교",
+      "titles": [
+        {
+          "type": "후킹형",
+          "text": "만년 다이어리 추천 3종 (유튜버 추천 기준)｜호보니치 데이프리·미도리 MD 노트·오롤리데이 종이 평량·가격 비교"
+        },
+        {
+          "type": "검색형",
+          "text": "만년 다이어리 추천 · 호보니치 데이프리 · 미도리 MD 노트 · 오롤리데이 비교"
+        },
+        {
+          "type": "질문형",
+          "text": "2027 다이어리, 호보니치·미도리·오롤리데이 중 뭘 살까?"
+        }
+      ],
+      "product": "만년 다이어리 추천 3종 (호보니치 데이프리·미도리 MD 노트·오롤리데이)",
+      "search_keyword": "만년 다이어리 추천 / 호보니치 데이프리 / 미도리 MD 노트",
+      "status": "ready",
+      "path": "posts/2026-12-27-john-undated-diary-3way/",
+      "page": "posts/2026-12-27-john-undated-diary-3way/index.html",
+      "post_txt": "posts/2026-12-27-john-undated-diary-3way/post.txt",
+      "meta": "posts/2026-12-27-john-undated-diary-3way/meta.json",
+      "images": [
+        "posts/2026-12-27-john-undated-diary-3way/00_cover_johndoelist.png"
+      ],
+      "hashtag_count": 30
+    },
+    {
+      "id": "2026-12-27-john-daiso-mini-tumbler",
+      "date": "2026-12-27",
+      "slot": "19",
+      "title": "다이소 미니텀블러 3천원~5천원 솔직 후기｜사기 전 상세페이지 주의점 꼭 보세요",
+      "titles": [
+        {
+          "type": "후킹형",
+          "text": "다이소 미니텀블러 3천원~5천원 솔직 후기｜사기 전 상세페이지 주의점 꼭 보세요"
+        },
+        {
+          "type": "검색형",
+          "text": "다이소 미니텀블러 가격·품번 · 150ml·200ml·260ml·350ml 정리"
+        },
+        {
+          "type": "질문형",
+          "text": "다이소 미니텀블러 3천원, 가방에 넣어도 될까?"
+        }
+      ],
+      "product": "다이소 미니텀블러 (150ml·200ml·260ml·350ml·둥근핸들죽통)",
+      "search_keyword": "다이소 미니텀블러 / 다이소 텀블러 품번 / 다이소 죽통",
+      "status": "ready",
+      "path": "posts/2026-12-27-john-daiso-mini-tumbler/",
+      "page": "posts/2026-12-27-john-daiso-mini-tumbler/index.html",
+      "post_txt": "posts/2026-12-27-john-daiso-mini-tumbler/post.txt",
+      "meta": "posts/2026-12-27-john-daiso-mini-tumbler/meta.json",
+      "images": [
+        "posts/2026-12-27-john-daiso-mini-tumbler/00_cover_johndoelist.png"
+      ],
+      "hashtag_count": 35
+    },
+    {
+      "id": "2026-12-27-john-2027-sheep-items",
+      "date": "2026-12-27",
+      "slot": "19",
+      "title": "2027 정미년 붉은 양의 해 새해 꿀템 BEST 5｜다이소 신년 양 시리즈(12/28)·붉은 양 키링·2027 달력 실제 판매가",
+      "titles": [
+        {
+          "type": "후킹형",
+          "text": "2027 정미년 붉은 양의 해 새해 꿀템 BEST 5｜다이소 신년 양 시리즈(12/28)·붉은 양 키링·2027 달력 실제 판매가"
+        },
+        {
+          "type": "검색형",
+          "text": "2027 정미년 양띠해 선물 · 붉은 양 키링 · 다이소 신년 양 시리즈"
+        },
+        {
+          "type": "질문형",
+          "text": "2027 붉은 양의 해, 새해 선물 뭐가 좋을까?"
+        }
+      ],
+      "product": "2027 정미년 붉은 양의 해 새해 꿀템 BEST 5",
+      "search_keyword": "2027 정미년 / 양띠해 선물 / 붉은 양 키링",
+      "status": "ready",
+      "path": "posts/2026-12-27-john-2027-sheep-items/",
+      "page": "posts/2026-12-27-john-2027-sheep-items/index.html",
+      "post_txt": "posts/2026-12-27-john-2027-sheep-items/post.txt",
+      "meta": "posts/2026-12-27-john-2027-sheep-items/meta.json",
+      "images": [
+        "posts/2026-12-27-john-2027-sheep-items/00_cover_johndoelist.png"
+      ],
+      "hashtag_count": 30
+    },
+    {
       "id": "2026-12-26-webtoon-best5",
       "date": "2026-12-28",
       "slot": "예정",
@@ -74,6 +421,37 @@
         "posts/2026-12-26-webtoon-best5/00_cover_johndoelist.png"
       ],
       "hashtag_count": 19
+    },
+    {
+      "id": "2026-12-26-john-cafe-yul",
+      "date": "2026-12-26",
+      "slot": "16",
+      "title": "화성 향남 근처 한옥카페 카페 율(CAFE YUL)｜지나가다 들르기 딱 좋은 햇살 맛집",
+      "titles": [
+        {
+          "type": "후킹형",
+          "text": "화성 향남 근처 한옥카페 카페 율(CAFE YUL)｜지나가다 들르기 딱 좋은 햇살 맛집"
+        },
+        {
+          "type": "검색형",
+          "text": "화성 한옥카페 · 향남 카페 · 카페 율 CAFE YUL"
+        },
+        {
+          "type": "질문형",
+          "text": "향남 근처 한옥카페 어디가 좋을까? 카페 율 다녀온 후기"
+        }
+      ],
+      "product": "카페 율(CAFE YUL) — 화성 향남 근처 한옥카페",
+      "search_keyword": "화성 한옥카페 / 향남 카페 / 카페 율",
+      "status": "ready",
+      "path": "posts/2026-12-26-john-cafe-yul/",
+      "page": "posts/2026-12-26-john-cafe-yul/index.html",
+      "post_txt": "posts/2026-12-26-john-cafe-yul/post.txt",
+      "meta": "posts/2026-12-26-john-cafe-yul/meta.json",
+      "images": [
+        "posts/2026-12-26-john-cafe-yul/00_cover_johndoelist.png"
+      ],
+      "hashtag_count": 32
     },
     {
       "id": "2026-12-26-06f-apple-pencil-tips",
@@ -467,7 +845,100 @@
       "hashtag_count": 30
     },
     {
-      "id": "2026-12-23-06",
+      "id": "2026-12-23-john-asobu-mini",
+      "date": "2026-12-26",
+      "slot": "16",
+      "title": "미니·캐릭터 텀블러 3종 찐 비교｜써모스 250ml · 레고트 피카츄 414ml · 아소부 200ml (다이소 주의점까지)",
+      "titles": [
+        {
+          "type": "후킹형",
+          "text": "미니·캐릭터 텀블러 3종 찐 비교｜써모스 250ml · 레고트 피카츄 414ml · 아소부 200ml (다이소 주의점까지)"
+        },
+        {
+          "type": "검색형",
+          "text": "미니 텀블러 비교 · 써모스 JNR-252K · 레고트 피카츄 414ml · 아소부 200ml"
+        },
+        {
+          "type": "질문형",
+          "text": "아이용 미니 텀블러, 써모스·레고트·아소부 중 뭐가 좋을까?"
+        }
+      ],
+      "product": "미니·캐릭터 텀블러 3종 비교 (써모스 JNR-252K · 레고트 피카츄 414ml · 아소부 200ml)",
+      "search_keyword": "미니 텀블러 비교 / 레고트 피카츄 텀블러 / 써모스 JNR-252K",
+      "status": "ready",
+      "path": "posts/2026-12-23-john-asobu-mini/",
+      "page": "posts/2026-12-23-john-asobu-mini/index.html",
+      "post_txt": "posts/2026-12-23-john-asobu-mini/post.txt",
+      "meta": "posts/2026-12-23-john-asobu-mini/meta.json",
+      "images": [
+        "posts/2026-12-23-john-asobu-mini/00_cover_johndoelist.png"
+      ],
+      "hashtag_count": 32
+    },
+    {
+      "id": "2026-12-23-john-aquaplanet-price",
+      "date": "2026-12-23",
+      "slot": "08",
+      "title": "제주 아쿠아플래닛 입장권 최저가 비교",
+      "titles": [
+        {
+          "type": "후킹형",
+          "text": "제주 아쿠아플래닛 입장권 최저가 비교"
+        },
+        {
+          "type": "검색형",
+          "text": "제주 아쿠아플래닛 입장권 최저가 비교 · 3대가족·휘닉스 20% 할인 정리"
+        },
+        {
+          "type": "질문형",
+          "text": "제주 아쿠아플래닛 입장권, 어디서 사야 제일 저렴할까?"
+        }
+      ],
+      "product": "제주 아쿠아플래닛 입장권 최저가 비교",
+      "search_keyword": "제주 아쿠아플래닛 할인",
+      "status": "draft",
+      "path": "posts/2026-12-23-john-aquaplanet-price/",
+      "page": "posts/2026-12-23-john-aquaplanet-price/index.html",
+      "post_txt": "posts/2026-12-23-john-aquaplanet-price/post.txt",
+      "meta": "posts/2026-12-23-john-aquaplanet-price/meta.json",
+      "images": [
+        "posts/2026-12-23-john-aquaplanet-price/00_cover_johndoelist.png"
+      ],
+      "hashtag_count": 10
+    },
+    {
+      "id": "2026-12-23-john-aquaplanet-food",
+      "date": "2026-12-23",
+      "slot": "08",
+      "title": "아쿠아플래닛 주변 맛집 & 아이랑 코스 (구글 평점)",
+      "titles": [
+        {
+          "type": "후킹형",
+          "text": "아쿠아플래닛 주변 맛집 & 아이랑 코스 (구글 평점)"
+        },
+        {
+          "type": "검색형",
+          "text": "성산·섭지코지 맛집 구글 평점 정리 · 아쿠아플래닛 주변 아이랑 코스"
+        },
+        {
+          "type": "질문형",
+          "text": "아쿠아플래닛 다녀와서 뭐 먹지? 주변 맛집·코스 평점 비교"
+        }
+      ],
+      "product": "아쿠아플래닛 주변 맛집 & 아이랑 코스 (구글 평점)",
+      "search_keyword": "성산 섭지코지 맛집 구글평점",
+      "status": "draft",
+      "path": "posts/2026-12-23-john-aquaplanet-food/",
+      "page": "posts/2026-12-23-john-aquaplanet-food/index.html",
+      "post_txt": "posts/2026-12-23-john-aquaplanet-food/post.txt",
+      "meta": "posts/2026-12-23-john-aquaplanet-food/meta.json",
+      "images": [
+        "posts/2026-12-23-john-aquaplanet-food/00_cover_johndoelist.png"
+      ],
+      "hashtag_count": 10
+    },
+    {
+      "id": "2026-12-23-06-hera",
       "date": "2026-12-23",
       "slot": "06",
       "title": "연말 모임 물광 파데, 6만원대로 끝냈어요",
@@ -488,17 +959,17 @@
       "product": "헤라 리플렉션 스킨 글로우 파운데이션 30g (SPF15/PA++ · 홀리데이 파우치+하이라이터 쿠션 미니 증정)",
       "search_keyword": "헤라 리플렉션 스킨 글로우 파운데이션",
       "status": "ready",
-      "path": "posts/2026-12-23-06/",
-      "page": "posts/2026-12-23-06/index.html",
-      "post_txt": "posts/2026-12-23-06/post.txt",
-      "meta": "posts/2026-12-23-06/meta.json",
+      "path": "posts/2026-12-23-06-hera/",
+      "page": "posts/2026-12-23-06-hera/index.html",
+      "post_txt": "posts/2026-12-23-06-hera/post.txt",
+      "meta": "posts/2026-12-23-06-hera/meta.json",
       "images": [
-        "posts/2026-12-23-06/01.jpg",
-        "posts/2026-12-23-06/02.jpg",
-        "posts/2026-12-23-06/03.jpg",
-        "posts/2026-12-23-06/04.jpg",
-        "posts/2026-12-23-06/05.jpg",
-        "posts/2026-12-23-06/06.jpg"
+        "posts/2026-12-23-06-hera/01.jpg",
+        "posts/2026-12-23-06-hera/02.jpg",
+        "posts/2026-12-23-06-hera/03.jpg",
+        "posts/2026-12-23-06-hera/04.jpg",
+        "posts/2026-12-23-06-hera/05.jpg",
+        "posts/2026-12-23-06-hera/06.jpg"
       ],
       "hashtag_count": 30
     },
@@ -853,7 +1324,38 @@
       "hashtag_count": 30
     },
     {
-      "id": "2026-12-22-celeb",
+      "id": "2026-12-22-john-bottle",
+      "date": "2026-12-22",
+      "slot": "08",
+      "title": "7세 유치원·초등 원터치 물병 3종 비교",
+      "titles": [
+        {
+          "type": "후킹형",
+          "text": "7세 유치원·초등 원터치 물병 3종 비교"
+        },
+        {
+          "type": "검색형",
+          "text": "7세 원터치 물병 비교 · 모즈스웨덴 · 날진 OTF 키즈 · 모슈 뉴 원터치"
+        },
+        {
+          "type": "질문형",
+          "text": "유치원·초등 입학 물병, 모즈스웨덴·날진·모슈 중 뭘 살까?"
+        }
+      ],
+      "product": "7세 유치원·초등 원터치 물병 3종 비교 (모즈스웨덴·날진 OTF 키즈·모슈)",
+      "search_keyword": "모즈스웨덴 원터치 키즈 보틀",
+      "status": "ready",
+      "path": "posts/2026-12-22-john-bottle/",
+      "page": "posts/2026-12-22-john-bottle/index.html",
+      "post_txt": "posts/2026-12-22-john-bottle/post.txt",
+      "meta": "posts/2026-12-22-john-bottle/meta.json",
+      "images": [
+        "posts/2026-12-22-john-bottle/00_cover_johndoelist.png"
+      ],
+      "hashtag_count": 0
+    },
+    {
+      "id": "2026-12-22-celeb-laundryou",
       "date": "2026-12-22",
       "slot": "celeb",
       "title": "고현정이 수시로 뿌린 그 미스트, 뭘까",
@@ -874,22 +1376,22 @@
       "product": "런드리유 카밍 고체미스트 100g (고현정 미스트 · 클린 페이스 솔리드 미스트 카밍)",
       "search_keyword": "런드리유 카밍 고체미스트",
       "status": "ready",
-      "path": "posts/2026-12-22-celeb/",
-      "page": "posts/2026-12-22-celeb/index.html",
-      "post_txt": "posts/2026-12-22-celeb/post.txt",
-      "meta": "posts/2026-12-22-celeb/meta.json",
+      "path": "posts/2026-12-22-celeb-laundryou/",
+      "page": "posts/2026-12-22-celeb-laundryou/index.html",
+      "post_txt": "posts/2026-12-22-celeb-laundryou/post.txt",
+      "meta": "posts/2026-12-22-celeb-laundryou/meta.json",
       "images": [
-        "posts/2026-12-22-celeb/01.jpg",
-        "posts/2026-12-22-celeb/02.jpg",
-        "posts/2026-12-22-celeb/03.jpg",
-        "posts/2026-12-22-celeb/04.jpg",
-        "posts/2026-12-22-celeb/05.jpg",
-        "posts/2026-12-22-celeb/06.jpg"
+        "posts/2026-12-22-celeb-laundryou/01.jpg",
+        "posts/2026-12-22-celeb-laundryou/02.jpg",
+        "posts/2026-12-22-celeb-laundryou/03.jpg",
+        "posts/2026-12-22-celeb-laundryou/04.jpg",
+        "posts/2026-12-22-celeb-laundryou/05.jpg",
+        "posts/2026-12-22-celeb-laundryou/06.jpg"
       ],
       "hashtag_count": 30
     },
     {
-      "id": "2026-12-22-12",
+      "id": "2026-12-22-12-kanu",
       "date": "2026-12-22",
       "slot": "12",
       "title": "네스프레소에 카누 캡슐을 넣어봤다",
@@ -910,22 +1412,22 @@
       "product": "카누 네스프레소 호환캡슐 윈터 스노우 10개입 x4 (동서식품 · 카누 공식 브랜드스토어)",
       "search_keyword": "카누 네스프레소 호환캡슐",
       "status": "ready",
-      "path": "posts/2026-12-22-12/",
-      "page": "posts/2026-12-22-12/index.html",
-      "post_txt": "posts/2026-12-22-12/post.txt",
-      "meta": "posts/2026-12-22-12/meta.json",
+      "path": "posts/2026-12-22-12-kanu/",
+      "page": "posts/2026-12-22-12-kanu/index.html",
+      "post_txt": "posts/2026-12-22-12-kanu/post.txt",
+      "meta": "posts/2026-12-22-12-kanu/meta.json",
       "images": [
-        "posts/2026-12-22-12/01.jpg",
-        "posts/2026-12-22-12/02.jpg",
-        "posts/2026-12-22-12/03.jpg",
-        "posts/2026-12-22-12/04.jpg",
-        "posts/2026-12-22-12/05.jpg",
-        "posts/2026-12-22-12/06.jpg"
+        "posts/2026-12-22-12-kanu/01.jpg",
+        "posts/2026-12-22-12-kanu/02.jpg",
+        "posts/2026-12-22-12-kanu/03.jpg",
+        "posts/2026-12-22-12-kanu/04.jpg",
+        "posts/2026-12-22-12-kanu/05.jpg",
+        "posts/2026-12-22-12-kanu/06.jpg"
       ],
       "hashtag_count": 30
     },
     {
-      "id": "2026-12-22-06",
+      "id": "2026-12-22-06-cuckoo",
       "date": "2026-12-22",
       "slot": "06",
       "title": "겨울 김장김치 자리, 폭 37cm면 끝?",
@@ -946,17 +1448,147 @@
       "product": "쿠쿠 미식 컬렉션 고메큐브 미니 김치냉장고 41L 노블화이트 CKR-CNLL520NW",
       "search_keyword": "쿠쿠 고메큐브",
       "status": "ready",
-      "path": "posts/2026-12-22-06/",
-      "page": "posts/2026-12-22-06/index.html",
-      "post_txt": "posts/2026-12-22-06/post.txt",
-      "meta": "posts/2026-12-22-06/meta.json",
+      "path": "posts/2026-12-22-06-cuckoo/",
+      "page": "posts/2026-12-22-06-cuckoo/index.html",
+      "post_txt": "posts/2026-12-22-06-cuckoo/post.txt",
+      "meta": "posts/2026-12-22-06-cuckoo/meta.json",
       "images": [
-        "posts/2026-12-22-06/01.jpg",
-        "posts/2026-12-22-06/02.jpg",
-        "posts/2026-12-22-06/03.jpg",
-        "posts/2026-12-22-06/04.jpg",
-        "posts/2026-12-22-06/05.jpg",
-        "posts/2026-12-22-06/06.jpg"
+        "posts/2026-12-22-06-cuckoo/01.jpg",
+        "posts/2026-12-22-06-cuckoo/02.jpg",
+        "posts/2026-12-22-06-cuckoo/03.jpg",
+        "posts/2026-12-22-06-cuckoo/04.jpg",
+        "posts/2026-12-22-06-cuckoo/05.jpg",
+        "posts/2026-12-22-06-cuckoo/06.jpg"
+      ],
+      "hashtag_count": 30
+    },
+    {
+      "id": "2026-12-21-john-gabe",
+      "date": "2026-12-21",
+      "slot": "주간",
+      "title": "가베가족 안녕 120 수배열판",
+      "titles": [
+        {
+          "type": "후킹형",
+          "text": "가베가족 안녕 120 수배열판"
+        },
+        {
+          "type": "검색형",
+          "text": "가베가족 안녕 120 수배열판 가격 · 쿠팡 38,460원"
+        },
+        {
+          "type": "질문형",
+          "text": "가베가족 안녕 120 수배열판, 쿠팡 38,460원이면 살 만할까?"
+        }
+      ],
+      "product": "가베가족 안녕 120 수배열판",
+      "search_keyword": "가베가족 안녕 120",
+      "status": "ready",
+      "path": "posts/2026-12-21-john-gabe/",
+      "page": "posts/2026-12-21-john-gabe/index.html",
+      "post_txt": "posts/2026-12-21-john-gabe/post.txt",
+      "meta": "posts/2026-12-21-john-gabe/meta.json",
+      "images": [],
+      "hashtag_count": 0
+    },
+    {
+      "id": "2026-12-21-06-pral",
+      "date": "2026-12-21",
+      "slot": "06",
+      "title": "메디큐브 상위 버전? 50만원 고주파의 정체",
+      "titles": [
+        {
+          "type": "후킹형",
+          "text": "메디큐브 상위 버전? 50만원 고주파의 정체"
+        },
+        {
+          "type": "검색형",
+          "text": "LG 프라엘 써마샷 얼티밋 가격·후기 · 브랜드스토어 497,000원"
+        },
+        {
+          "type": "질문형",
+          "text": "LG 프라엘 써마샷 얼티밋, 50만원 고주파 살 만할까?"
+        }
+      ],
+      "product": "LG 프라엘 써마샷 얼티밋 (메디큐브 상위 버전? 50만원 고주파의 정체)",
+      "search_keyword": "LG 프라엘 써마샷 얼티밋",
+      "status": "ready",
+      "path": "posts/2026-12-21-06-pral/",
+      "page": "posts/2026-12-21-06-pral/index.html",
+      "post_txt": "posts/2026-12-21-06-pral/post.txt",
+      "meta": "posts/2026-12-21-06-pral/meta.json",
+      "images": [
+        "posts/2026-12-21-06-pral/01.jpg",
+        "posts/2026-12-21-06-pral/02.jpg",
+        "posts/2026-12-21-06-pral/03.jpg",
+        "posts/2026-12-21-06-pral/04.jpg",
+        "posts/2026-12-21-06-pral/05.jpg",
+        "posts/2026-12-21-06-pral/06.jpg"
+      ],
+      "hashtag_count": 30
+    },
+    {
+      "id": "2026-12-20-john-neo",
+      "date": "2026-12-20",
+      "slot": "오후",
+      "title": "네오 크래프트 자석블럭",
+      "titles": [
+        {
+          "type": "후킹형",
+          "text": "네오 크래프트 자석블럭"
+        },
+        {
+          "type": "검색형",
+          "text": "네오 크래프트 자석블럭 후기 · 레고 좋아하는 아이 기준 수정본"
+        },
+        {
+          "type": "질문형",
+          "text": "레고 좋아하는 아이, 네오 크래프트 자석블럭 괜찮을까?"
+        }
+      ],
+      "product": "네오 크래프트 자석블럭",
+      "search_keyword": "네오 크래프트 자석블럭",
+      "status": "ready",
+      "path": "posts/2026-12-20-john-neo/",
+      "page": "posts/2026-12-20-john-neo/index.html",
+      "post_txt": "posts/2026-12-20-john-neo/post.txt",
+      "meta": "posts/2026-12-20-john-neo/meta.json",
+      "images": [],
+      "hashtag_count": 0
+    },
+    {
+      "id": "2026-12-20-06-laneige",
+      "date": "2026-12-20",
+      "slot": "06",
+      "title": "입술 각질 싹… 오연서가 \"집에서 늘 떨어지지 않아요\"라던 립 마스크, 만원대!",
+      "titles": [
+        {
+          "type": "후킹형",
+          "text": "입술 각질 싹… 오연서가 \"집에서 늘 떨어지지 않아요\"라던 립 마스크, 만원대!"
+        },
+        {
+          "type": "검색형",
+          "text": "라네즈 립 슬리핑 마스크 EX · 오연서 립 마스크 · 올리브영 만원대"
+        },
+        {
+          "type": "질문형",
+          "text": "입술 각질엔 뭐가 좋을까? 오연서가 꺼낸 라네즈 립 슬리핑 마스크 후기"
+        }
+      ],
+      "product": "라네즈 립 슬리핑 마스크 EX (오연서 립 마스크)",
+      "search_keyword": "라네즈 립 슬리핑 마스크",
+      "status": "ready",
+      "path": "posts/2026-12-20-06-laneige/",
+      "page": "posts/2026-12-20-06-laneige/index.html",
+      "post_txt": "posts/2026-12-20-06-laneige/post.txt",
+      "meta": "posts/2026-12-20-06-laneige/meta.json",
+      "images": [
+        "posts/2026-12-20-06-laneige/01.jpg",
+        "posts/2026-12-20-06-laneige/02.jpg",
+        "posts/2026-12-20-06-laneige/03.jpg",
+        "posts/2026-12-20-06-laneige/04.jpg",
+        "posts/2026-12-20-06-laneige/05.jpg",
+        "posts/2026-12-20-06-laneige/06.jpg"
       ],
       "hashtag_count": 30
     }

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "2026-12-27-john-2027-sheep-items",
+  "date": "2026-12-27",
+  "slot": "19",
+  "blog": "johndoelist",
+  "status": "ready",
+  "product": "2027 정미년 붉은 양의 해 새해 꿀템 BEST 5",
+  "brand": "다이소 / 텐바이텐 / 마플샵 / 카카오 선물하기 / 무인양품",
+  "search_keyword": "2027 정미년 / 양띠해 선물 / 붉은 양 키링",
+  "note": "존도리스트 정본 대표 카드 jdl_2027_sheep_items_cover.png 1장(-30 자간) · 해시태그 30개 · 실존 상품 5분류 품번·판매가 실측 · 아직 미발행",
+  "titles": [
+    {
+      "type": "후킹형",
+      "text": "2027 정미년 붉은 양의 해 새해 꿀템 BEST 5｜다이소 신년 양 시리즈(12/28)·붉은 양 키링·2027 달력 실제 판매가"
+    },
+    {
+      "type": "검색형",
+      "text": "2027 정미년 양띠해 선물 · 붉은 양 키링 · 다이소 신년 양 시리즈"
+    },
+    {
+      "type": "질문형",
+      "text": "2027 붉은 양의 해, 새해 선물 뭐가 좋을까?"
+    }
+  ],
+  "images": [
+    "00_cover_johndoelist.png"
+  ],
+  "post_txt": "post.txt",
+  "titles_txt": "titles.txt",
+  "page": "index.html"
+}

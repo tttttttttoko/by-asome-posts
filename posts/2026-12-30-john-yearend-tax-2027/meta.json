@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "2026-12-30-john-yearend-tax-2027",
+  "date": "2026-12-30",
+  "slot": "초안",
+  "blog": "johndoelist",
+  "status": "draft",
+  "product": "2027 연말정산 맞벌이 공제 몰아주기 (초등 저학년 예체능 학원비·자녀세액공제·신용카드 한도 총정리)",
+  "brand": "국세청",
+  "search_keyword": "2027 연말정산 / 맞벌이 연말정산 공제 몰아주기 / 초등 저학년 예체능 학원비 교육비 공제",
+  "note": "초안 대기 · 발행 권장 2027-01-01~01-14(1/15 간소화 개통 전) · 국세청 보도자료·연말정산 종합안내·공포 법령 대조 · 대표 카드 yearend_tax_2027_cover_johndoelist.png(정본 1200×600) · 해시태그 30개 · 2026년 귀속과 2027년 사용분 구분 정리",
+  "titles": [
+    {
+      "type": "후킹형",
+      "text": "2027 연말정산 맞벌이 공제 몰아주기｜초등 저학년 예체능 학원비·자녀세액공제·신용카드 한도 총정리 (2026년 귀속)"
+    },
+    {
+      "type": "검색형",
+      "text": "2027 연말정산 맞벌이 공제 몰아주기 · 초등 저학년 예체능 학원비·자녀세액공제·신용카드 한도"
+    },
+    {
+      "type": "질문형",
+      "text": "맞벌이 연말정산, 자녀 공제는 누가 받는 게 유리할까?"
+    }
+  ],
+  "images": [
+    "00_cover_johndoelist.png",
+    "01_schedule.png",
+    "02_arts_academy.png",
+    "03_card_limit.png",
+    "04_dual_income.png",
+    "05_2026_vs_2027.png"
+  ],
+  "post_txt": "post.txt",
+  "titles_txt": "titles.txt",
+  "page": "index.html"
+}

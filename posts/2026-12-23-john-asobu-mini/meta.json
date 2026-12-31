@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "2026-12-23-john-asobu-mini",
+  "date": "2026-12-26",
+  "slot": "16",
+  "blog": "johndoelist",
+  "status": "ready",
+  "product": "미니·캐릭터 텀블러 3종 비교 (써모스 JNR-252K · 레고트 피카츄 414ml · 아소부 200ml)",
+  "brand": "써모스 / 레고트 / 아소부",
+  "search_keyword": "미니 텀블러 비교 / 레고트 피카츄 텀블러 / 써모스 JNR-252K",
+  "note": "내돈내산 비교 · 대표 카드 mini_tumbler_3way_2x1_paperlogy_v2.png 1장 · 해시태그 32개 · 피카츄 414ml 정정판 · 12-26 존도리스트 발행 완료 (구 12-23 초안 항목 갱신)",
+  "titles": [
+    {
+      "type": "후킹형",
+      "text": "미니·캐릭터 텀블러 3종 찐 비교｜써모스 250ml · 레고트 피카츄 414ml · 아소부 200ml (다이소 주의점까지)"
+    },
+    {
+      "type": "검색형",
+      "text": "미니 텀블러 비교 · 써모스 JNR-252K · 레고트 피카츄 414ml · 아소부 200ml"
+    },
+    {
+      "type": "질문형",
+      "text": "아이용 미니 텀블러, 써모스·레고트·아소부 중 뭐가 좋을까?"
+    }
+  ],
+  "images": [
+    "00_cover_johndoelist.png"
+  ],
+  "post_txt": "post.txt",
+  "titles_txt": "titles.txt",
+  "page": "index.html"
+}

@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "2026-12-21-john-gabe",
+  "date": "2026-12-21",
+  "slot": "주간",
+  "blog": "johndoelist",
+  "status": "ready",
+  "product": "가베가족 안녕 120 수배열판",
+  "brand": "가베가족",
+  "search_keyword": "가베가족 안녕 120",
+  "note": "38,460원 · 원고 채팅 전달됨 · 쿠팡 38,460원 (60일 최저가) · 원고 전문은 채팅 전달분(공용 창고 미보관)",
+  "titles": [
+    {
+      "type": "후킹형",
+      "text": "가베가족 안녕 120 수배열판"
+    },
+    {
+      "type": "검색형",
+      "text": "가베가족 안녕 120 수배열판 가격 · 쿠팡 38,460원"
+    },
+    {
+      "type": "질문형",
+      "text": "가베가족 안녕 120 수배열판, 쿠팡 38,460원이면 살 만할까?"
+    }
+  ],
+  "images": [],
+  "post_txt": "post.txt",
+  "titles_txt": "titles.txt",
+  "page": "index.html"
+}

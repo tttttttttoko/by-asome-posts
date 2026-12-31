@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "2026-12-27-john-wish-temples",
+  "date": "2026-12-27",
+  "slot": "19",
+  "blog": "johndoelist",
+  "status": "ready",
+  "product": "연초 소원 비는 절 모음 BEST 6 (2027 정미년)",
+  "brand": "관악산 연주대 / 보문사 / 갓바위 / 낙산사 홍련암 / 해동용궁사 / 제주 관음사",
+  "search_keyword": "연초 소원 비는 절 / 새해 소원 비는 곳 / 기도 명당",
+  "note": "존도리스트 정본 대표 카드 jdl_wish_temples_cover.png 1장(-30 자간) · 해시태그 30개 · 입장료·주차·운영시간 2026-12 공식·관광공사 대조 · 아직 미발행",
+  "titles": [
+    {
+      "type": "후킹형",
+      "text": "연초 소원 비는 절 모음 BEST 6｜관악산 연주대·보문사·갓바위·낙산사 홍련암·해동용궁사·제주 관음사 (2027 정미년)"
+    },
+    {
+      "type": "검색형",
+      "text": "연초 소원 비는 절 · 새해 소원 빌기 좋은 사찰 6곳 · 2027 정미년"
+    },
+    {
+      "type": "질문형",
+      "text": "2027년 새해 소원, 어느 절에서 비는 게 좋을까?"
+    }
+  ],
+  "images": [
+    "00_cover_johndoelist.png"
+  ],
+  "post_txt": "post.txt",
+  "titles_txt": "titles.txt",
+  "page": "index.html"
+}

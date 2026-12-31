@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "2026-12-23-john-aquaplanet-price",
+  "date": "2026-12-23",
+  "slot": "08",
+  "blog": "johndoelist",
+  "status": "draft",
+  "product": "제주 아쿠아플래닛 입장권 최저가 비교",
+  "brand": "아쿠아플래닛 제주",
+  "search_keyword": "제주 아쿠아플래닛 할인",
+  "note": "순수 정보성 (마이리얼트립 35,500원대 / 3대가족·휘닉스 20% 36,400원) · 45,500원 다 내면 손해! 3대가족·휘닉스 20% 꿀팁",
+  "titles": [
+    {
+      "type": "후킹형",
+      "text": "제주 아쿠아플래닛 입장권 최저가 비교"
+    },
+    {
+      "type": "검색형",
+      "text": "제주 아쿠아플래닛 입장권 최저가 비교 · 3대가족·휘닉스 20% 할인 정리"
+    },
+    {
+      "type": "질문형",
+      "text": "제주 아쿠아플래닛 입장권, 어디서 사야 제일 저렴할까?"
+    }
+  ],
+  "images": [
+    "00_cover_johndoelist.png"
+  ],
+  "post_txt": "post.txt",
+  "titles_txt": "titles.txt",
+  "page": "index.html"
+}

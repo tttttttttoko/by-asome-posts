@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "2026-12-27-john-undated-diary-3way",
+  "date": "2026-12-27",
+  "slot": "19",
+  "blog": "johndoelist",
+  "status": "ready",
+  "product": "만년 다이어리 추천 3종 (호보니치 데이프리·미도리 MD 노트·오롤리데이)",
+  "brand": "호보니치 / 미도리 / 오롤리데이",
+  "search_keyword": "만년 다이어리 추천 / 호보니치 데이프리 / 미도리 MD 노트",
+  "note": "존도리스트 정본 대표 카드 jdl_undated_diary_3way_cover.png 1장(-30 자간) · 해시태그 30개 · 유튜버 추천 출처·평량·가격·단점 실측 · 아직 미발행",
+  "titles": [
+    {
+      "type": "후킹형",
+      "text": "만년 다이어리 추천 3종 (유튜버 추천 기준)｜호보니치 데이프리·미도리 MD 노트·오롤리데이 종이 평량·가격 비교"
+    },
+    {
+      "type": "검색형",
+      "text": "만년 다이어리 추천 · 호보니치 데이프리 · 미도리 MD 노트 · 오롤리데이 비교"
+    },
+    {
+      "type": "질문형",
+      "text": "2027 다이어리, 호보니치·미도리·오롤리데이 중 뭘 살까?"
+    }
+  ],
+  "images": [
+    "00_cover_johndoelist.png"
+  ],
+  "post_txt": "post.txt",
+  "titles_txt": "titles.txt",
+  "page": "index.html"
+}

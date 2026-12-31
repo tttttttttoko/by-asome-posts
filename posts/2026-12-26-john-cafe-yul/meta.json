@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "2026-12-26-john-cafe-yul",
+  "date": "2026-12-26",
+  "slot": "16",
+  "blog": "johndoelist",
+  "status": "ready",
+  "product": "카페 율(CAFE YUL) — 화성 향남 근처 한옥카페",
+  "brand": "카페 율(CAFE YUL)",
+  "search_keyword": "화성 한옥카페 / 향남 카페 / 카페 율",
+  "note": "내돈내산 방문 후기 · 대표 카드(존도리스트 정본) 1장 · 해시태그 32개 · 12-26 존도리스트 발행 완료",
+  "titles": [
+    {
+      "type": "후킹형",
+      "text": "화성 향남 근처 한옥카페 카페 율(CAFE YUL)｜지나가다 들르기 딱 좋은 햇살 맛집"
+    },
+    {
+      "type": "검색형",
+      "text": "화성 한옥카페 · 향남 카페 · 카페 율 CAFE YUL"
+    },
+    {
+      "type": "질문형",
+      "text": "향남 근처 한옥카페 어디가 좋을까? 카페 율 다녀온 후기"
+    }
+  ],
+  "images": [
+    "00_cover_johndoelist.png"
+  ],
+  "post_txt": "post.txt",
+  "titles_txt": "titles.txt",
+  "page": "index.html"
+}

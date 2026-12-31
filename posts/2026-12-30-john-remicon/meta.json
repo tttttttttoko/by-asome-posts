@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "2026-12-30-john-remicon",
+  "date": "2026-12-30",
+  "slot": "초안",
+  "blog": "johndoelist",
+  "status": "draft",
+  "product": "제주 대형카페 레미콘(REMICON) (화북이동 베이커리 카페)",
+  "brand": "레미콘(REMICON)",
+  "search_keyword": "제주 레미콘 카페 / 화북이동 카페 / 제주 대형카페",
+  "note": "초안 대기 · 본문에 [여기에 오늘 직접 드신 메뉴 맛, 아이들 반응, 붐빈 정도 한두 줄만 넣으시면 완성!] 자리 있음 — 유나님 한두 줄 받으면 반영 · 해시태그 30개 포함 · 아직 미발행",
+  "titles": [
+    {
+      "type": "후킹형",
+      "text": "제주 대형카페 레미콘(REMICON) 방문 후기 (화북이동 주차 편한 베이커리 카페, 메뉴·가격 정리)"
+    },
+    {
+      "type": "검색형",
+      "text": "제주 레미콘 카페 · 화북이동 대형카페 · 메뉴·가격·주차 정리"
+    },
+    {
+      "type": "질문형",
+      "text": "제주공항 근처 주차 편한 대형카페, 레미콘 가볼 만할까?"
+    }
+  ],
+  "images": [],
+  "post_txt": "post.txt",
+  "titles_txt": "titles.txt",
+  "page": "index.html"
+}

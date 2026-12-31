@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "2026-12-31-john-aquaplanet-family-discount",
+  "date": "2026-12-31",
+  "slot": "예약",
+  "blog": "johndoelist",
+  "status": "scheduled",
+  "publish_date": "2026-12-31",
+  "product": "아쿠아플래닛 제주 가족 할인 총정리 (3대 가족·휘닉스 20% vs NOL 35,500원, 4인·5인 비용 비교)",
+  "brand": "아쿠아플래닛 제주",
+  "search_keyword": "아쿠아플래닛 제주 할인 / 아쿠아플래닛 제주 3대 가족 할인 / 아쿠아플래닛 제주 입장권 가격",
+  "note": "2026-12-31 발행용 · 2026-12-30 조회 기준 공식 홈페이지·NOL·네이버예약·마이리얼트립 실측 · 커버 aquaplanet_jeju_cover_johndoelist.png(정본 1200×600) + 본문 카드 5장 · 해시태그 30개 · [여기에 아이들 반응·오션아레나 본 소감 한두 줄만 넣으면 완성!] 자리 있음 · 아직 미발행",
+  "titles": [
+    {
+      "type": "후킹형",
+      "text": "아쿠아플래닛 제주 가족 할인 총정리｜3대 가족·휘닉스 20% vs NOL 35,500원, 4인·5인 비용 비교 (2026.12.30 실측)"
+    },
+    {
+      "type": "검색형",
+      "text": "아쿠아플래닛 제주 할인 총정리 · 3대 가족 20%·휘닉스 20%·NOL 35,500원 비교"
+    },
+    {
+      "type": "질문형",
+      "text": "아쿠아플래닛 제주 입장권, 4인·5인 어디서 사야 제일 싸게 살까?"
+    }
+  ],
+  "images": [
+    "00_cover_johndoelist.png",
+    "01_prices.png",
+    "02_discounts.png",
+    "03_shows.png",
+    "04_route.png",
+    "05_parking_checklist.png"
+  ],
+  "post_txt": "post.txt",
+  "titles_txt": "titles.txt",
+  "page": "index.html"
+}

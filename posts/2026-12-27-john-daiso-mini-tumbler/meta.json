@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "2026-12-27-john-daiso-mini-tumbler",
+  "date": "2026-12-27",
+  "slot": "19",
+  "blog": "johndoelist",
+  "status": "ready",
+  "product": "다이소 미니텀블러 (150ml·200ml·260ml·350ml·둥근핸들죽통)",
+  "brand": "다이소",
+  "search_keyword": "다이소 미니텀블러 / 다이소 텀블러 품번 / 다이소 죽통",
+  "note": "내돈내산 실물 후기 · 대표 카드(존도리스트 정본, -30 자간) 1장 · 해시태그 35개 · 12-27 실물 사진 7장·영상 2개 반영(품번 1056067 둥근핸들죽통 350ml 민트 추가) · 아직 미발행",
+  "titles": [
+    {
+      "type": "후킹형",
+      "text": "다이소 미니텀블러 3천원~5천원 솔직 후기｜사기 전 상세페이지 주의점 꼭 보세요"
+    },
+    {
+      "type": "검색형",
+      "text": "다이소 미니텀블러 가격·품번 · 150ml·200ml·260ml·350ml 정리"
+    },
+    {
+      "type": "질문형",
+      "text": "다이소 미니텀블러 3천원, 가방에 넣어도 될까?"
+    }
+  ],
+  "images": [
+    "00_cover_johndoelist.png"
+  ],
+  "post_txt": "post.txt",
+  "titles_txt": "titles.txt",
+  "page": "index.html"
+}
