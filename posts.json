@@ -2,10 +2,46 @@
   "repo": "tttttttttoko/by-asome-posts",
   "base_url": "https://tttttttttoko.github.io/by-asome-posts/",
   "raw_base": "https://raw.githubusercontent.com/tttttttttoko/by-asome-posts/main/",
-  "updated_at": "2027-01-02T12:14:10+09:00",
-  "count": 52,
-  "latest": "2027-01-02-12",
+  "updated_at": "2027-01-03T06:16:15+09:00",
+  "count": 53,
+  "latest": "2027-01-03-06",
   "posts": [
+    {
+      "id": "2027-01-03-06",
+      "date": "2027-01-03",
+      "slot": "06",
+      "title": "음쓰 처리기 미닉스 vs 쿠쿠, 3만원 차이",
+      "titles": [
+        {
+          "type": "후킹형",
+          "text": "음쓰 처리기 미닉스 vs 쿠쿠, 3만원 차이"
+        },
+        {
+          "type": "검색형",
+          "text": "미닉스 더플렌더 MAX 3L vs 쿠쿠 에코웨일 큐브 2L 음식물처리기 가격 비교"
+        },
+        {
+          "type": "질문형",
+          "text": "음식물처리기 2L vs 3L, 뭘 살까?"
+        }
+      ],
+      "product": "미닉스 음식물 처리기 더플렌더 MAX 3L MNFD-200G vs 쿠쿠 건조분쇄형 에코웨일 큐브 2L 음식물처리기 CFD-FNL201DCGW",
+      "search_keyword": "미닉스 더플렌더 MAX vs 쿠쿠 에코웨일 큐브 2L / 음식물처리기 비교",
+      "status": "ready",
+      "path": "posts/2027-01-03-06/",
+      "page": "posts/2027-01-03-06/index.html",
+      "post_txt": "posts/2027-01-03-06/post.txt",
+      "meta": "posts/2027-01-03-06/meta.json",
+      "images": [
+        "posts/2027-01-03-06/00_cover_sage.png",
+        "posts/2027-01-03-06/01.jpg",
+        "posts/2027-01-03-06/02.jpg",
+        "posts/2027-01-03-06/03.jpg",
+        "posts/2027-01-03-06/04.jpg",
+        "posts/2027-01-03-06/05.jpg"
+      ],
+      "hashtag_count": 30
+    },
     {
       "id": "2027-01-02-12",
       "date": "2027-01-02",
