@@ -2,10 +2,46 @@
   "repo": "tttttttttoko/by-asome-posts",
   "base_url": "https://tttttttttoko.github.io/by-asome-posts/",
   "raw_base": "https://raw.githubusercontent.com/tttttttttoko/by-asome-posts/main/",
-  "updated_at": "2026-12-31T17:34:38+09:00",
-  "count": 51,
-  "latest": "2027-01-01-12-starbucks-dolce",
+  "updated_at": "2027-01-02T12:14:10+09:00",
+  "count": 52,
+  "latest": "2027-01-02-12",
   "posts": [
+    {
+      "id": "2027-01-02-12",
+      "date": "2027-01-02",
+      "slot": "12",
+      "title": "브리타 정품 vs 호환, 4,300원 차이",
+      "titles": [
+        {
+          "type": "후킹형",
+          "text": "브리타 정품 vs 호환, 4,300원 차이"
+        },
+        {
+          "type": "검색형",
+          "text": "브리타 정수기 필터 정품 막스트라 프로 vs 워터포유 호환 6개입 가격"
+        },
+        {
+          "type": "질문형",
+          "text": "브리타 필터 정품 vs 호환, 뭐가 나을까?"
+        }
+      ],
+      "product": "브리타 정수기 필터 막스트라 프로 퓨어 퍼포먼스 4입+4입 (정품) vs [호환] 워터포유 브리타 정수기 필터 6개입",
+      "search_keyword": "브리타 정수기 필터 정품 vs 호환 / 워터포유 브리타 호환 필터 6개입",
+      "status": "ready",
+      "path": "posts/2027-01-02-12/",
+      "page": "posts/2027-01-02-12/index.html",
+      "post_txt": "posts/2027-01-02-12/post.txt",
+      "meta": "posts/2027-01-02-12/meta.json",
+      "images": [
+        "posts/2027-01-02-12/00_cover_sage.png",
+        "posts/2027-01-02-12/01.jpg",
+        "posts/2027-01-02-12/02.jpg",
+        "posts/2027-01-02-12/03.jpg",
+        "posts/2027-01-02-12/04.jpg",
+        "posts/2027-01-02-12/05.jpg"
+      ],
+      "hashtag_count": 30
+    },
     {
       "id": "2027-01-01-12-starbucks-dolce",
       "date": "2027-01-01",
